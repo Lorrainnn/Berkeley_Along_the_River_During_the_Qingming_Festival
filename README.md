@@ -9,7 +9,7 @@ The initial baseline is **SDXL + style LoRA + Canny ControlNet + overlapping-win
 - Trained LoRA, 400/800/1200-step checkpoints, full scrolls, previews, tiles, and the original website are preserved locally.
 - Shared modules and CLI commands replace the notebook as the formal pipeline. Historical notebooks/scripts are archived locally.
 - CPU checks verified baseline crop pixels, story/prompts, layout calculations, color processing, and website build outputs. GPU inference, adapter loading, and optimizer restoration have **not** been rerun.
-- Code publication and upload to the private model repository were authorized by the project owner. Model: [Lorrainnn/QingMingShangHeTu](https://huggingface.co/Lorrainnn/QingMingShangHeTu). See the model-sharing guide for release status and pinned loading instructions.
+- Code is published on GitHub. Target model repository: [Lorrainnn/QingMingShangHeTu](https://huggingface.co/Lorrainnn/QingMingShangHeTu). Adapter upload is pending Hugging Face write access and verified private visibility; no model weights have been uploaded yet. See the model-sharing guide.
 - Existing numerical evaluation was not run historically. Comparisons now provide useful diagnostics and visual review, not a claim of improved quality.
 
 See [baseline validation](docs/baseline.md), [model loading/sharing](docs/model_sharing.md), [quality priorities](docs/generation_quality.md), and [publication review](docs/sharing_review.md).

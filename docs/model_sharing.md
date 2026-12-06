@@ -19,11 +19,11 @@ Run `python scripts/qingming.py checkpoints` for safe header/hash inventory. It 
 
 ## Private repositories and versions
 
-Proposed inference repository: `Lorrainnn/QingMingShangHeTu`. The actual Hugging Face owner and team access remain unresolved. Use immutable commit revisions and tags such as `legacy-baseline-v1` and later `quality-v2`. Include the adapter, model card, configuration, and provenance record; exclude base models and optimizer pickles.
+Proposed inference repository: `Lorrainnn/QingMingShangHeTu`. The project owner selected this repository. Team access is managed separately. Use immutable commit revisions and tags such as `legacy-baseline-v1` and later `quality-v2`. Include the adapter, model card, configuration, and provenance record; exclude base models and optimizer pickles.
 
 Keep training states in the historical backup initially. If remote resumption is needed, use a separate private `<approved-owner>/berkeley-qingming-training-state` repository with complete checkpoint folders and exact environment/trainer records.
 
-No remote repository, upload, or invitation was created. `python scripts/prepare_sharing.py` makes a local Git-ignored inference package with verified adapter copy, configuration, release metadata, and [draft model card](README-model-template.md). Code commit and model links remain explicitly unresolved.
+The owner-provided repository exists. No adapter upload or invitation has been completed: the cached credential was denied repository-settings access (HTTP 403), and the repository was still public at verification. Upload must wait for private visibility and sufficient write access. `python scripts/prepare_sharing.py` makes a local Git-ignored inference package with verified adapter copy, configuration, release metadata, and [draft model card](README-model-template.md). Code commit and model links remain explicitly unresolved.
 
 ## Loading without Drive
 
@@ -43,3 +43,7 @@ This previews only. An approved run adds `--execute`; downloads additionally req
 A new run uses a new LoRA unless `--resume` is explicit. Copy trusted checkpoint folders into a new run before testing continuation. The official trainer resolves checkpoint names inside its output directory; the wrapper enforces this relationship. Max steps is the final total optimizer target, not additional steps.
 
 Loading an inference adapter does not restore optimizer/RNG state. Starting a fresh optimizer trajectory from adapter weights alone is a different operation and remains future work. Existing state files are present but exact legacy restoration is unverified because historical dependency/trainer revisions are missing. Only load trusted pickle state.
+
+## Publication status
+
+The reviewed code was pushed to the target GitHub repository at code commit `2f94713f3673c02d54ac54dcf1bf38398d472870`. Adapter upload is pending authentication/privacy setup; no model revision is advertised as downloadable.

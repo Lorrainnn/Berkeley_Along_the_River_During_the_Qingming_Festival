@@ -36,3 +36,7 @@ The original website footer references credits not copied into its built output.
 The sharing script reports common credential-pattern matches and machine-path locations without printing secret values, hashes candidate files, and verifies the copied inference adapter. This is not an exhaustive secret audit. Local Git setup does not change the remote. No pushes, cloud model repositories, collaborator invitations, or deployments occur automatically.
 
 The owner subsequently instructed GitHub publication and selected `Lorrainnn/QingMingShangHeTu` for the adapter. This authorizes the reviewed code-only file set and private inference package; it does not assign a project license or authorize excluded source assets, optional samples, training state, or website deployment. No license is asserted by this release.
+
+## Execution status
+
+The reviewed 51-file code/documentation set was committed and pushed to GitHub with the owner's explicit authorization. Raw/processed data, image examples, optimizer state, model weights, and built website were excluded. The selected Hugging Face repository is `Lorrainnn/QingMingShangHeTu`; the cached token was denied settings access, so no adapter upload occurred. Private visibility and write access must be verified first.
