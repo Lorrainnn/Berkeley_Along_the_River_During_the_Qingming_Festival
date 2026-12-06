@@ -2,8 +2,8 @@
 
 ## Implementation generations
 
-- **Original:** byte-preserved notebook/scripts in `notebooks/original`, excluded from public tracking pending ownership/metadata review. Historical files retain their original language, paths, and outputs as evidence; new code/docs are English.
-- **Refactored baseline v1:** shared modules and baseline config. No new training algorithm or quality enhancement is claimed.
+- **Original:** byte-preserved notebook/scripts in `notebooks/original`, preserved locally outside Git. Historical files retain their original language, paths, and outputs as evidence; new code/docs are English.
+- **Refactored baseline v1:** shared modules and baseline config.
 - **Future variants:** separate configurations/output/model versions. Scan restoration, semantic region conditioning, diffusion detail passes, and reward training are planned rather than implemented.
 
 `baseline_files.json` records sizes and hashes for preserved artifacts and relocated archives. Data, LoRA, checkpoints, output images, and the original built website remain intact.
@@ -24,7 +24,7 @@ Experimental generated sprites and parallax logic remain archived; the working w
 
 ## Validation evidence
 
-CPU checks used Python 3.15.2, NumPy 2.5.5, Pillow 13.0.0, OpenCV-headless 5.1.0.95, pytest 9.2.0, and Ruff 0.17.6. This is not a GPU training recommendation.
+CPU checks used Python 3.15.2, NumPy 2.5.5, Pillow 13.0.0, OpenCV-headless 5.1.0.95, pytest 9.2.0, and Ruff 0.17.6.
 
 - Original versus refactored story coordinates and prompts match.
 - Canny layout and color operations match pixel-for-pixel against original code under the same CPU environment.
@@ -35,4 +35,4 @@ CPU checks used Python 3.15.2, NumPy 2.5.5, Pillow 13.0.0, OpenCV-headless 5.1.0
 
 Private historical tests skip when archives are unavailable. Website parity is a build comparison, not browser screenshot validation. SDXL numeric execution, model loading, optimizer restoration, and GPU dependency compatibility remain unverified. Different kernels/packages can alter GPU pixels even with equivalent source math.
 
-A local browser smoke check opened the page, paused animation, invoked zoom-in, and opened the Lawrence Hall of Science card. This is not an exhaustive cross-browser audit.
+A local browser smoke check opened the page, paused animation, invoked zoom-in, and opened the Lawrence Hall of Science card.

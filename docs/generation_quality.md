@@ -15,23 +15,23 @@ The goal is a better painting and a usable workflow. Keep a few fixed difficult 
 
 Choose matching crops around campus3, campus5, the bridge, and waterfront. Keep scene coverage, seed, and raw/processed status explicit. Existing dry-run and LoRA previews are not matched comparisons.
 
-Inspect actual text truncation and move essential content into the available prompt budget. Review landmark cutouts and edge maps. Compare a few approved LoRA/ControlNet/guidance values on one scene when a concrete visual question justifies it. Inspect the website's 50/50 blend at actual display scale: super-resolution can sharpen edges but cannot reliably reconstruct missing object structure.
+Inspect actual text truncation and move essential content into the available prompt budget. Review landmark cutouts and edge maps. Compare a few LoRA/ControlNet/guidance values on one scene when a concrete visual question justifies it. Inspect the website's 50/50 blend at actual display scale: super-resolution can sharpen edges but cannot reliably reconstruct missing object structure.
 
 ## Priority 2: targeted structural refinement
 
 Region-conditioned window generation and landmark repainting are plausible inference improvements, not implemented features. Test one difficult area before regenerating the whole scroll. Compare object-region violations, recognizable structure, artistic texture, and composition drift. A high-resolution detail pass can invent details or move the composition.
 
-The historical task note's denoising-strength arithmetic must be checked against actual img2img timestep conventions; it is not a certified recipe.
+The historical task note's denoising-strength arithmetic must be checked against actual img2img timestep conventions; verify the timestep mapping before using it.
 
 ## Priority 3: data and LoRA
 
 If inference controls cannot resolve persistent ambiguity, create a new explicit dataset version. Review full-resolution crop quality, filter empty regions, and add content-specific captions. Preserve original scan/captions as baseline. Evaluate scan restoration separately from caption changes when practical. Avoid random splits of overlapping neighboring crops if using a held-out check.
 
-More steps or higher rank are not automatic quality improvements. Give each approved training run a visual acceptance goal and a limited budget.
+More steps or higher rank are not automatic quality improvements. Give each training run a visual acceptance goal and a limited budget.
 
 ## Longer term
 
-Only consider diffusion-specific preference/reward training if simpler changes plateau and reliable human judgments exist. CLIP or sharpness rewards alone can favor unwanted artifacts or damage style. LLM SFT/GRPO and RL are not project requirements.
+Only consider diffusion-specific preference/reward training if simpler changes plateau and reliable human judgments exist. CLIP or sharpness rewards alone can favor unwanted artifacts or damage style.
 
 ## Review mechanism
 

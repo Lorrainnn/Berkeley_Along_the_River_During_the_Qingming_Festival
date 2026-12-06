@@ -9,5 +9,5 @@
   "unit_tests": "9 passed",
   "lint": "passed",
   "packaging": "Editable install and console entry point verified without ML extras",
-  "browser_smoke": "Local page opened; animation pause, zoom-in action, and Lawrence Hall of Science card opening verified. Not an exhaustive browser audit."
+  "browser_smoke": "Local page opened; animation pause, zoom-in action, and Lawrence Hall of Science card opening verified."
 }
