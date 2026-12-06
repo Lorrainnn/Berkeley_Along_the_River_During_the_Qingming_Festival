@@ -9,7 +9,7 @@ The initial baseline is **SDXL + style LoRA + Canny ControlNet + overlapping-win
 - Trained LoRA, 400/800/1200-step checkpoints, full scrolls, previews, tiles, and the original website are preserved locally.
 - Shared modules and CLI commands replace the notebook as the formal pipeline. Historical notebooks/scripts are archived locally.
 - CPU checks verified baseline crop pixels, story/prompts, layout calculations, color processing, and website build outputs. GPU inference, adapter loading, and optimizer restoration have **not** been rerun.
-- Code is published on GitHub. Target model repository: [Lorrainnn/QingMingShangHeTu](https://huggingface.co/Lorrainnn/QingMingShangHeTu). Adapter upload is pending Hugging Face write access and verified private visibility; no model weights have been uploaded yet. See the model-sharing guide.
+- Code is published on GitHub. The inference adapter is published publicly at [Lorrainnn/QingMingShangHeTu](https://huggingface.co/Lorrainnn/QingMingShangHeTu), tag `legacy-baseline-v1`. The uploaded adapter SHA-256 matches the preserved original. See the model-sharing guide for an immutable revision and loading instructions.
 - Existing numerical evaluation was not run historically. Comparisons now provide useful diagnostics and visual review, not a claim of improved quality.
 
 See [baseline validation](docs/baseline.md), [model loading/sharing](docs/model_sharing.md), [quality priorities](docs/generation_quality.md), and [publication review](docs/sharing_review.md).
@@ -74,9 +74,17 @@ The existing scan is 38,414 × 1,800. Baseline preparation makes full-height, ov
 
 ## Load the model and generate
 
-The existing adapter is `lora/pytorch_lora_weights.safetensors`, a Diffusers UNet LoRA rather than a full SDXL model. It needs the separately loaded base model, VAE, and ControlNet. For future private Hub loading, authenticate outside committed code and pass `--lora <approved-repo>` and `--lora-revision <immutable-commit>`. See [model loading](docs/model_sharing.md).
+The existing adapter is `lora/pytorch_lora_weights.safetensors`, a Diffusers UNet LoRA rather than a full SDXL model. It needs the separately loaded base model, VAE, and ControlNet. For the public Hub release, use `--lora Lorrainnn/QingMingShangHeTu` and the immutable revision below. No token is required for public downloads; credentials for any future private releases must stay outside committed code. See [model loading](docs/model_sharing.md).
 
-Review without loading models or allocating a GPU:
+Review the published adapter configuration without loading models or allocating a GPU:
+
+```bash
+python scripts/render_scroll.py --preview --lora Lorrainnn/QingMingShangHeTu --lora-revision a5b034c7450df7c73a8aded7902b2acaf235d164 --output out/hub-preview-v1
+```
+
+This previews only. After compute/download approval, add `--execute --allow-downloads`. The complete renderer still requires a local control image and the separately loaded SDXL/VAE/ControlNet components.
+
+Review local-adapter generation without loading models:
 
 ```bash
 python scripts/render_scroll.py --preview --output out/preview-v1
@@ -118,6 +126,6 @@ Comparisons require matching dimensions and coordinates. They save a crop sheet,
 
 ## Collaboration and next steps
 
-GitHub holds reviewed code/configuration/docs and approved small examples. Hugging Face will hold private versioned adapters. Savio is for future approved GPU work. Drive remains a historical backup until replacement sharing is verified.
+GitHub holds reviewed code/configuration/docs and approved small examples. Hugging Face holds the public baseline adapter; future releases can use the appropriate reviewed visibility. Savio is for future approved GPU work. Drive remains a historical backup until replacement sharing is verified.
 
 Prioritize prompt budgeting, input/control quality, and local inference refinement before retraining. Data/caption improvements, region conditioning, and detail passes are [future work](docs/generation_quality.md). No Savio job or new training was run during this refactor.

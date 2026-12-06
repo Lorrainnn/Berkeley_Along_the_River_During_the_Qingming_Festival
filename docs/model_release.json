@@ -1,0 +1,15 @@
+{
+  "repo_id": "Lorrainnn/QingMingShangHeTu",
+  "private": false,
+  "hf_commit": "a5b034c7450df7c73a8aded7902b2acaf235d164",
+  "tag": "legacy-baseline-v1",
+  "code_commit": "ad56bf84b4146d3d08e3cd3855779b79ad824931",
+  "adapter_sha256": "e0b71ce74129f2374ed8a9c924a6c26e31ddb77046d35ae9b43cc6c98c8d7c04",
+  "files": [
+    ".gitattributes",
+    "README.md",
+    "baseline_config.json",
+    "pytorch_lora_weights.safetensors",
+    "release.json"
+  ]
+}

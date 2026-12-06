@@ -40,3 +40,7 @@ The owner subsequently instructed GitHub publication and selected `Lorrainnn/Qin
 ## Execution status
 
 The reviewed 51-file code/documentation set was committed and pushed to GitHub with the owner's explicit authorization. Raw/processed data, image examples, optimizer state, model weights, and built website were excluded. The selected Hugging Face repository is `Lorrainnn/QingMingShangHeTu`; the cached token was denied settings access, so no adapter upload occurred. Private visibility and write access must be verified first.
+
+## Completed model release
+
+The owner subsequently authorized public visibility. The inference-only package was uploaded to `Lorrainnn/QingMingShangHeTu` at Hub commit `a5b034c7450df7c73a8aded7902b2acaf235d164` and tagged `legacy-baseline-v1`. Remote SHA-256 verification passed. The earlier cached-token/settings failure did not upload any model data; it was resolved using an owner-supplied write credential through hidden, ephemeral terminal input. Credentials were not written to source, configuration, model metadata, or Git history. Intermediate checkpoints, optimizer state, source assets, optional image examples, and website deployment remain excluded.

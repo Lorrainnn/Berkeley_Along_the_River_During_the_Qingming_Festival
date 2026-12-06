@@ -17,33 +17,36 @@ It is 185,963,768 bytes with 1,120 FP32 UNet LoRA tensors. It is a Diffusers ada
 
 Run `python scripts/qingming.py checkpoints` for safe header/hash inventory. It never unpickles training state.
 
-## Private repositories and versions
+## Published inference release
 
-Proposed inference repository: `Lorrainnn/QingMingShangHeTu`. The project owner selected this repository. Team access is managed separately. Use immutable commit revisions and tags such as `legacy-baseline-v1` and later `quality-v2`. Include the adapter, model card, configuration, and provenance record; exclude base models and optimizer pickles.
+- Model: [Lorrainnn/QingMingShangHeTu](https://huggingface.co/Lorrainnn/QingMingShangHeTu).
+- Visibility: **public**, explicitly authorized by the project owner.
+- Tag: `legacy-baseline-v1`.
+- Immutable Hub commit: `a5b034c7450df7c73a8aded7902b2acaf235d164`.
+- Associated code commit: `ad56bf84b4146d3d08e3cd3855779b79ad824931`.
+- Contents: inference adapter, model card, baseline configuration, and release metadata, plus Hugging Face's `.gitattributes`.
+- Verification: remote adapter LFS SHA-256 equals the preserved local adapter SHA-256 above.
 
-Keep training states in the historical backup initially. If remote resumption is needed, use a separate private `<approved-owner>/berkeley-qingming-training-state` repository with complete checkpoint folders and exact environment/trainer records.
+No base-model weights, training images, intermediate adapters, optimizer states, or credentials were uploaded. Intermediate checkpoints and full training states remain preserved locally. The historical training code commit is unknown; the associated code commit identifies the portable refactored baseline, not the original training source.
 
-The owner-provided repository exists. No adapter upload or invitation has been completed: the cached credential was denied repository-settings access (HTTP 403), and the repository was still public at verification. Upload must wait for private visibility and sufficient write access. `python scripts/prepare_sharing.py` makes a local Git-ignored inference package with verified adapter copy, configuration, release metadata, and [draft model card](README-model-template.md). Code commit and model links remain explicitly unresolved.
+## Load without Drive
 
-## Loading without Drive
-
-For a locally downloaded adapter, configure `paths.lora`. For an approved private Hub release:
+The public model does not require a token. Review the operation first:
 
 ```bash
-hf auth login
-python scripts/render_scroll.py --preview \
-  --lora 'Lorrainnn/QingMingShangHeTu' \
-  --lora-revision '<immutable-model-commit>' --output out/team-preview
+python scripts/render_scroll.py --preview --lora Lorrainnn/QingMingShangHeTu --lora-revision a5b034c7450df7c73a8aded7902b2acaf235d164 --output out/hub-preview-v1
 ```
 
-This previews only. An approved run adds `--execute`; downloads additionally require `--allow-downloads`. Credentials stay outside source/configuration. The full renderer loads SDXL, VAE, and Canny ControlNet separately and also needs approved control/data assets.
+An approved inference run adds `--execute`; model downloads additionally require `--allow-downloads`. Supply the local control image through the configuration or `--control`. The renderer loads SDXL, the VAE, and Canny ControlNet separately. Public availability of the adapter does not package the project's source photographs or control assets.
 
-## Training continuation
+For local use, set `paths.lora` to the adapter directory. For future private model releases, authenticate through the local Hugging Face credential store; never place tokens in scripts, configurations, model cards, or Git history. Pin immutable model commits when reproducing an output rather than relying on the moving main branch.
 
-A new run uses a new LoRA unless `--resume` is explicit. Copy trusted checkpoint folders into a new run before testing continuation. The official trainer resolves checkpoint names inside its output directory; the wrapper enforces this relationship. Max steps is the final total optimizer target, not additional steps.
+## New training versus resumption
 
-Loading an inference adapter does not restore optimizer/RNG state. Starting a fresh optimizer trajectory from adapter weights alone is a different operation and remains future work. Existing state files are present but exact legacy restoration is unverified because historical dependency/trainer revisions are missing. Only load trusted pickle state.
+The training wrapper creates a new LoRA unless `--resume` is explicit. Copy complete trusted checkpoint directories into a new run before testing continuation. The official trainer resolves checkpoint names inside its output directory, and the wrapper enforces that relationship. Maximum steps is the final total optimizer target, not additional steps.
 
-## Publication status
+Loading this published inference adapter does not restore optimizer, scheduler, scaler, or RNG state. Starting a new optimizer trajectory from adapter weights alone is a different operation and remains future work. Exact legacy state compatibility is unverified because original dependency/trainer revisions are missing. Only load trusted pickle state. Keep optimizer-resumable states separately from inference releases.
 
-The reviewed code was pushed to the target GitHub repository at code commit `2f94713f3673c02d54ac54dcf1bf38398d472870`. Adapter upload is pending authentication/privacy setup; no model revision is advertised as downloadable.
+## Release permissions
+
+The owner explicitly authorized this public adapter upload. No project/model license was invented. Review the SDXL derivative terms and other applicable source terms before further redistribution. See [publication review](sharing_review.md). GPU adapter loading and generation were not executed as part of publication.
