@@ -1,0 +1,315 @@
+{
+  "chapters": [
+    {
+      "key": "hills",
+      "title": "Berkeley Hills",
+      "n": 2,
+      "lon": [
+        -122.243,
+        -122.2505
+      ],
+      "water": [
+        0.82,
+        0.88
+      ],
+      "prompt": "misty Berkeley hills at dawn, eucalyptus and oak woods, hikers with dogs, deer grazing, travelers on a winding trail down toward the town"
+    },
+    {
+      "key": "campus",
+      "title": "UC Berkeley",
+      "n": 8,
+      "lon": [
+        -122.2505,
+        -122.2668
+      ],
+      "water": "creek",
+      "prompt": "a great university among trees and lawns, crowds of tiny students walking, cycling, reading and talking, a small creek winding through"
+    },
+    {
+      "key": "downtown",
+      "title": "Downtown Berkeley",
+      "n": 1,
+      "water": [
+        0.82,
+        0.87
+      ],
+      "prompt": "busy town streets, a train station entrance with commuters, buses, a theater, food carts, porters carrying goods"
+    },
+    {
+      "key": "shore",
+      "title": "Berkeley Shoreline",
+      "n": 1,
+      "water": [
+        0.66,
+        1.1
+      ],
+      "prompt": "a marina on the bay shore, fishermen, kite flyers, sailboats leaving the harbor"
+    },
+    {
+      "key": "baybridge",
+      "title": "Bay Bridge",
+      "n": 1,
+      "water": [
+        0.66,
+        1.1
+      ],
+      "prompt": "a great suspension bridge across the bay packed with carts and vehicles, ferries and boats crowding beneath it, people shouting from decks, the dramatic heart of the scroll"
+    },
+    {
+      "key": "ferry",
+      "title": "Ferry Building",
+      "n": 1,
+      "water": [
+        0.7,
+        1.1
+      ],
+      "prompt": "a waterfront ferry terminal with a tall clock tower, a lively market, ferries docking, crowds unloading goods"
+    },
+    {
+      "key": "chinatown",
+      "title": "Chinatown",
+      "n": 1,
+      "water": [
+        0.86,
+        1.1
+      ],
+      "prompt": "the entrance of a dense market street with red lanterns, dumpling and tea shops, a cable car climbing a steep hill"
+    },
+    {
+      "key": "goldengate",
+      "title": "Golden Gate",
+      "n": 1,
+      "water": [
+        0.62,
+        1.1
+      ],
+      "prompt": "a red suspension bridge fading into fog at the mouth of the bay, open water, a few boats, sparse travelers, the quiet end of the journey"
+    }
+  ],
+  "landmarks": [
+    {
+      "file": "lawrence_hall.jpg",
+      "name": "Lawrence Hall of Science",
+      "lon": -122.2465,
+      "lat": 37.8794,
+      "h": 0.14,
+      "desc": "a modern science center on the hilltop overlooking the bay"
+    },
+    {
+      "file": "big_c.jpg",
+      "name": "Big C",
+      "lon": -122.2487,
+      "lat": 37.8752,
+      "h": 0.07,
+      "base": 0.34,
+      "desc": "a giant golden letter C on the grassy hillside"
+    },
+    {
+      "file": "memorial_stadium.jpg",
+      "name": "Memorial Stadium",
+      "lon": -122.2508,
+      "lat": 37.871,
+      "h": 0.16,
+      "desc": "a large stadium bowl at the foot of the hills"
+    },
+    {
+      "file": "international_house.jpg",
+      "name": "International House",
+      "lon": -122.2518,
+      "lat": 37.8697,
+      "h": 0.22,
+      "desc": "a large Spanish-style hall with a domed tower"
+    },
+    {
+      "file": "greek_theatre.jpg",
+      "name": "Greek Theatre",
+      "lon": -122.2543,
+      "lat": 37.8736,
+      "h": 0.12,
+      "desc": "an open-air classical amphitheater with a columned stage"
+    },
+    {
+      "file": "hearst_mining.jpg",
+      "name": "Hearst Mining Building",
+      "lon": -122.2572,
+      "lat": 37.8743,
+      "h": 0.18,
+      "desc": "a granite Beaux-Arts hall with three tall arched entrances"
+    },
+    {
+      "file": "evans_hall.jpg",
+      "name": "Evans Hall",
+      "lon": -122.2578,
+      "lat": 37.8737,
+      "h": 0.24,
+      "desc": "a tall brutalist concrete hall"
+    },
+    {
+      "file": "campanile.jpg",
+      "name": "Sather Tower (Campanile)",
+      "lon": -122.2578,
+      "lat": 37.8721,
+      "h": 0.55,
+      "desc": "a tall granite bell tower with a green copper pyramid roof, the tallest structure on the scroll"
+    },
+    {
+      "file": "south_hall.jpg",
+      "name": "South Hall",
+      "lon": -122.2583,
+      "lat": 37.8711,
+      "h": 0.14,
+      "desc": "an old red-brick Victorian hall with a mansard roof"
+    },
+    {
+      "file": "soda_hall.jpg",
+      "name": "Soda Hall",
+      "lon": -122.2588,
+      "lat": 37.8756,
+      "h": 0.15,
+      "desc": "a modern brick and concrete computer science building"
+    },
+    {
+      "file": "sproul_hall.jpg",
+      "name": "Sproul Hall",
+      "lon": -122.2588,
+      "lat": 37.8697,
+      "h": 0.18,
+      "desc": "a neoclassical administration hall with tall columns and wide steps"
+    },
+    {
+      "file": "wheeler_hall.jpg",
+      "name": "Wheeler Hall",
+      "lon": -122.2591,
+      "lat": 37.8714,
+      "h": 0.17,
+      "desc": "a long neoclassical lecture hall with columns"
+    },
+    {
+      "file": "doe_library.jpg",
+      "name": "Doe Library",
+      "lon": -122.2594,
+      "lat": 37.8723,
+      "h": 0.19,
+      "desc": "a monumental columned library"
+    },
+    {
+      "file": "sather_gate.jpg",
+      "name": "Sather Gate",
+      "lon": -122.2595,
+      "lat": 37.8703,
+      "h": 0.22,
+      "desc": "an ornate wrought-iron gate between two stone pillars on a bridge over the creek"
+    },
+    {
+      "file": "mlk_union.jpg",
+      "name": "MLK Student Union",
+      "lon": -122.2599,
+      "lat": 37.8689,
+      "h": 0.15,
+      "desc": "a modern student union building beside a busy plaza"
+    },
+    {
+      "file": "vlsb.jpg",
+      "name": "Valley Life Sciences Building",
+      "lon": -122.2623,
+      "lat": 37.8714,
+      "h": 0.16,
+      "desc": "a huge art-deco science building with a dinosaur skeleton inside"
+    },
+    {
+      "file": "berkeley_pier.jpg",
+      "name": "Berkeley Pier",
+      "chapter": "shore",
+      "x": 0.5,
+      "base": 0.7,
+      "h": 0.1,
+      "desc": "a long wooden pier reaching into the bay"
+    },
+    {
+      "file": "bay_bridge.jpg",
+      "name": "Bay Bridge",
+      "chapter": "baybridge",
+      "x": 0.5,
+      "base": 0.66,
+      "h": 0.4,
+      "desc": ""
+    },
+    {
+      "file": "ferry_building.jpg",
+      "name": "Ferry Building",
+      "chapter": "ferry",
+      "x": 0.55,
+      "base": 0.66,
+      "h": 0.42,
+      "desc": ""
+    },
+    {
+      "file": "chinatown_gate.jpg",
+      "name": "Dragon Gate",
+      "chapter": "chinatown",
+      "x": 0.6,
+      "base": 0.72,
+      "h": 0.28,
+      "desc": "a gate with a green tiled roof and dragons"
+    },
+    {
+      "file": "golden_gate.jpg",
+      "name": "Golden Gate Bridge",
+      "chapter": "goldengate",
+      "x": 0.45,
+      "base": 0.6,
+      "h": 0.38,
+      "desc": ""
+    }
+  ],
+  "districts": [
+    {
+      "name": "Strawberry Canyon",
+      "lon": [
+        -122.244,
+        -122.2505
+      ],
+      "desc": "a wooded canyon with a creek"
+    },
+    {
+      "name": "Faculty Glade",
+      "lon": [
+        -122.256,
+        -122.2575
+      ],
+      "desc": "a grassy glade by the creek with picnickers"
+    },
+    {
+      "name": "Memorial Glade",
+      "lon": [
+        -122.259,
+        -122.2605
+      ],
+      "desc": "a crowded glade full of students lounging around a bronze bear statue, blue and gold banners"
+    },
+    {
+      "name": "Sproul Plaza",
+      "lon": [
+        -122.2586,
+        -122.26
+      ],
+      "desc": "a plaza crowded with student club tables under parasols and blue and gold banners"
+    },
+    {
+      "name": "Telegraph Avenue",
+      "lon": [
+        -122.258,
+        -122.2602
+      ],
+      "desc": "in the foreground a crowded avenue of bookstores, record shops, cafes and tea stalls, blue and gold shop flags"
+    },
+    {
+      "name": "Eucalyptus Grove",
+      "lon": [
+        -122.264,
+        -122.266
+      ],
+      "desc": "a towering eucalyptus grove beside the creek"
+    }
+  ]
+}

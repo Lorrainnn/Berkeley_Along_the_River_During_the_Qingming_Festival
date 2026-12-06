@@ -1,0 +1,83 @@
+{
+  "version": "refactored-baseline-v1",
+  "paths": {
+    "workspace": "..",
+    "source": "source",
+    "dataset": "dataset",
+    "landmarks": "landmarks",
+    "landmarks_clean": "landmarks_clean",
+    "lora": "lora",
+    "control": "layout/control.png",
+    "output": "out/refactored-baseline",
+    "cache": ".cache/huggingface",
+    "story": "story.json"
+  },
+  "models": {
+    "base": "stabilityai/stable-diffusion-xl-base-1.0",
+    "base_revision": null,
+    "vae": "madebyollin/sdxl-vae-fp16-fix",
+    "vae_revision": null,
+    "controlnet": "diffusers/controlnet-canny-sdxl-1.0",
+    "controlnet_revision": null,
+    "lora_revision": null,
+    "lora_weight_name": "pytorch_lora_weights.safetensors"
+  },
+  "dataset": {
+    "sources": [
+      "qingming_song.jpg"
+    ],
+    "resolution": 1024,
+    "max_crop_side": 2048,
+    "blank_std_threshold": 12,
+    "jpeg_quality": 95,
+    "caption": "qmsht style, Chinese handscroll painting, ink and light color on silk, ruled-line architecture, tiny figures in Song dynasty robes"
+  },
+  "layout": {
+    "segment_width": 1024,
+    "height": 768
+  },
+  "generation": {
+    "device": "cuda",
+    "precision": "float16",
+    "lora_scale": 1.0,
+    "controlnet_scale": 0.7,
+    "guidance": 7.0,
+    "steps": 30,
+    "stride_latent": 32,
+    "seed": 280,
+    "preview_segments": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "preview_steps": 25,
+    "style_prompt": "qmsht style, Song dynasty handscroll, dense bustling crowds of tiny college students in hoodies with backpacks, bikes, market stalls, vivid mineral colors on silk, ",
+    "negative_prompt": "photo, photorealistic, 3d render, oil painting, neon, faded, washed out, low contrast, desaturated, empty foreground, text, watermark, signature, blurry, large figures, close-up portrait, frame, border, calligraphy, inscription, colophon, seal, text panel, Song dynasty robes, hanfu, traditional costume",
+    "color": 1.5,
+    "contrast": 1.15,
+    "autocontrast_cutoff": 0.5
+  },
+  "training": {
+    "diffusers_version": "0.36.0",
+    "trainer_script": null,
+    "trainer_sha256": "b127404c8ccd7d34ac9ca04770acb87f9126ec5f9f1bb1a4d3794ca1c5a95597",
+    "resolution": 1024,
+    "train_batch_size": 1,
+    "gradient_accumulation_steps": 4,
+    "gradient_checkpointing": true,
+    "use_8bit_adam": true,
+    "learning_rate": 0.0001,
+    "lr_scheduler": "constant",
+    "lr_warmup_steps": 0,
+    "max_train_steps": 1200,
+    "rank": 32,
+    "mixed_precision": "fp16",
+    "checkpointing_steps": 400,
+    "seed": 42,
+    "report_to": "tensorboard",
+    "train_text_encoder": false
+  }
+}

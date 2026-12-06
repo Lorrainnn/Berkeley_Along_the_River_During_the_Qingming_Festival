@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Berkeley Along the River</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+TC:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet museum gallery, the painting is the star; words are short wall labels.
+   IDEA: a silk handscroll unrolled right to left on a dark lacquer table, read like the original.
+   PICTURE: the scroll itself, full width, with hover spotlights on buildings and a seal-red outline.
+   COLOUR and TYPE: lacquer brown-black, aged silk gold, one vermilion seal accent; Cormorant + Noto Serif TC.
+   LAYOUT: title band, the scroll (most of the screen), a minimap, then a short "how it was made" and credits. */
+:root{color-scheme:light dark;--bg:light-dark(#efe6d2,#17110d);--panel:light-dark(#e4d7bb,#221a14);--ink:light-dark(#2a1d12,#efe3cb);--mute:light-dark(#6d5a44,#b6a283);--seal:#b3322a;--silk:#c9a25a;--line:light-dark(#cdbb98,#3a2e24)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Serif 4",Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond","Noto Serif TC",Georgia,serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Serif TC","Songti TC",serif}
+button{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 32px;padding:clamp(18px,3vw,34px) max(4vw,16px) 14px}
+.top h1{font-size:clamp(32px,4.6vw,52px)}
+.top h1 .zh{display:block;font-size:.62em;letter-spacing:.12em;color:var(--seal);margin-bottom:6px}
+.top p{margin:6px 0 0;color:var(--mute);max-width:62ch}
+.hint{font-size:14px;color:var(--mute);display:flex;gap:14px;flex-wrap:wrap}
+.hint b{color:var(--ink);font-weight:600}
+</style>
+<header class="top">
+  <div>
+    <h1><span class="zh">柏克萊上河圖</span>Berkeley Along the River</h1>
+    <p>A day's journey from the Berkeley Hills, through campus, across the Bay Bridge and into San Francisco, painted in the manner of Zhang Zeduan's <i>Along the River During the Qingming Festival</i>.</p>
+  </div>
+  <div class="hint"><span><b>Scroll</b> to unroll, right to left</span><span><b>Hover</b> a building</span><span><b>Click</b> for its story</span></div>
+</header>
+
+<style>
+.stage{position:relative;background:#120d0a;padding:14px 0 10px;border-block:1px solid #3a2e24}
+.rod{position:absolute;top:0;bottom:0;width:18px;z-index:3;pointer-events:none;background:linear-gradient(90deg,#3b2414,#7a4b26 45%,#2a190e)}
+.rod.l{left:0}.rod.r{right:0}
+.view{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;cursor:grab;outline:none;margin:0 18px;
+  border-block:9px solid #33465a;box-shadow:inset 0 0 0 1px #6f86a0;background:#2b2118}
+.view::-webkit-scrollbar{display:none}
+.view.drag{cursor:grabbing}
+.view:focus-visible{box-shadow:inset 0 0 0 2px var(--silk)}
+.track{position:relative;height:var(--h,60vh);display:flex;flex-direction:row-reverse;width:max-content}
+.track img{height:100%;width:auto;aspect-ratio:4/3;display:block;user-select:none;-webkit-user-drag:none;flex:none}
+.spot{position:absolute;border-radius:6px;cursor:pointer;transition:box-shadow .25s,background .25s;outline:none}
+.spot:hover,.spot:focus-visible,.spot.on{box-shadow:0 0 0 2px var(--seal),0 0 24px 6px rgba(179,50,42,.45),0 0 0 9999px rgba(10,6,4,.42);background:rgba(255,240,210,.06);z-index:2}
+.spot.district{border-radius:50%}
+.tag{position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);white-space:nowrap;pointer-events:none;
+  background:#f3e8cf;color:#2a1d12;font:600 15px/1 "Cormorant Garamond",serif;padding:6px 10px 5px;border:1px solid #5c3a22;border-radius:3px;opacity:0;transition:opacity .2s}
+.spot.low .tag{bottom:auto;top:calc(100% + 8px)}
+.spot:hover .tag,.spot:focus-visible .tag,.spot.on .tag{opacity:1}
+.fx{position:absolute;pointer-events:none}
+.water{background-repeat:no-repeat;filter:url(#ripple);
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(180deg,transparent,#000 12%,#000 90%,transparent);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(180deg,transparent,#000 12%,#000 90%,transparent);mask-composite:intersect}
+.tree{background-repeat:no-repeat;transform-origin:50% 100%;animation:sway var(--t) ease-in-out infinite alternate;animation-delay:var(--dl);filter:url(#leaves);
+  -webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%)}
+@keyframes sway{from{transform:skewX(calc(var(--a) * -1))}to{transform:skewX(var(--a))}}
+.mist{mix-blend-mode:screen;opacity:.5;background:radial-gradient(ellipse 30% 45% at 25% 50%,rgba(255,250,236,.75),transparent 70%),radial-gradient(ellipse 25% 40% at 70% 45%,rgba(255,250,236,.6),transparent 70%);
+  background-size:200% 100%;animation:drift var(--t) ease-in-out infinite alternate}
+@keyframes drift{from{background-position:0% 0}to{background-position:100% 0}}
+.flock{animation:fly var(--t) linear infinite;animation-delay:var(--dl)}
+.flock path{stroke:#2a2631;stroke-width:1.3;fill:none;stroke-linecap:round;transform-box:fill-box;transform-origin:50% 100%;animation:flap .45s ease-in-out infinite alternate}
+.flock path:nth-child(2n){animation-duration:.52s}.flock path:nth-child(3n){animation-duration:.6s}
+@keyframes flap{to{transform:scaleY(.35)}}
+@keyframes fly{from{transform:translateX(0)}to{transform:translateX(var(--d))}}
+.mover.boat{animation:bob 4.2s ease-in-out infinite alternate}.mover.walk{animation:step .75s ease-in-out infinite alternate}.mover.ride{animation:step .45s ease-in-out infinite alternate}
+@keyframes bob{from{transform:translateY(0) rotate(-.7deg)}to{transform:translateY(.25%) rotate(.7deg)}}
+@keyframes step{to{transform:translateY(-1.5%)}}
+.paused *{animation-play-state:paused!important}
+.mover{position:absolute;pointer-events:none;mix-blend-mode:multiply;z-index:1}
+.mover img{width:100%;height:100%;display:block;animation:go var(--t) linear infinite;animation-delay:var(--dl)}
+.paused .mover img{animation-play-state:paused}
+@keyframes go{0%{transform:translateX(0) scaleX(var(--f))}49.99%{transform:translateX(var(--d)) scaleX(var(--f))}50%{transform:translateX(var(--d)) scaleX(calc(var(--f) * -1))}100%{transform:translateX(0) scaleX(calc(var(--f) * -1))}}
+.chap{position:absolute;top:26px;left:34px;z-index:4;pointer-events:none;color:#f3e8cf;text-shadow:0 1px 6px #000,0 0 2px #000;transition:opacity .5s}
+.chap .zh{font-size:clamp(20px,2.4vw,30px);letter-spacing:.14em;display:block}
+.chap span:last-child{font:italic 500 18px/1.2 "Cormorant Garamond",serif}
+.ctrl{position:absolute;right:30px;top:24px;z-index:4;display:flex;gap:6px}
+.ctrl button{width:44px;height:44px;border-radius:50%;border:1px solid #6b5640;background:rgba(23,17,13,.8);color:#efe3cb;font-size:20px;cursor:pointer}
+.ctrl button:focus-visible{outline:2px solid var(--silk)}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" id="fxsvg">
+ <filter id="ripple" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.005 0.07" numOctaves="2" seed="7" result="n"><animate attributeName="baseFrequency" dur="10s" values="0.005 0.07;0.007 0.085;0.005 0.07" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G"/></filter>
+ <filter id="leaves" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="1" seed="3" result="n"><animate attributeName="baseFrequency" dur="6s" values="0.03;0.036;0.03" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G"/></filter>
+</svg>
+<section class="stage" aria-label="The scroll">
+  <div class="rod l"></div><div class="rod r"></div>
+  <div class="chap" id="chap" aria-live="polite"><span class="zh"></span><span></span></div>
+  <div class="ctrl"><button id="pp" aria-label="Pause the motion" aria-pressed="false">❚❚</button><button id="zo" aria-label="Zoom out">−</button><button id="zi" aria-label="Zoom in">+</button></div>
+  <div class="view" id="view" tabindex="0" aria-label="Scroll painting, use arrow keys to move">
+    <div class="track" id="track"></div>
+  </div>
+</section>
+
+<style>
+.mini{position:relative;margin:12px max(4vw,16px) 0;height:46px;cursor:pointer;border:1px solid var(--line);background:#2b2118;overflow:hidden}
+.mini .strip{display:flex;flex-direction:row-reverse;height:100%}
+.mini img{height:100%;width:auto;flex:1 1 0;object-fit:cover;opacity:.85}
+.mini .win{position:absolute;top:0;bottom:0;border:2px solid var(--seal);background:rgba(179,50,42,.12);pointer-events:none}
+.ticks{position:relative;height:22px;margin:2px max(4vw,16px) 0;font-size:13px;letter-spacing:-.01em;color:var(--mute)}
+.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap;cursor:pointer}
+@media(max-width:600px){.ticks span:not(.k){display:none}}
+</style>
+<div class="mini" id="mini" aria-label="Overview, click to jump"><div class="strip" id="strip"></div><div class="win" id="win"></div></div>
+<div class="ticks" id="ticks"></div>
+
+<style>
+.card{position:fixed;left:50%;bottom:20px;transform:translate(-50%,140%);width:min(560px,calc(100% - 24px));z-index:10;
+  background:#f3e8cf;color:#2a1d12;border:1px solid #5c3a22;box-shadow:0 18px 40px rgba(0,0,0,.45);padding:18px 20px 16px 22px;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.card.open{transform:translate(-50%,0)}
+.card h3{font-size:30px}
+.card .ch{font:500 14px/1.4 "Noto Serif TC",serif;color:#8a3a22;letter-spacing:.08em;margin-bottom:6px}
+.card p{margin:8px 0 0}
+.card .x{position:absolute;right:8px;top:8px;width:44px;height:44px;border:0;background:none;font-size:26px;cursor:pointer;color:#5c3a22}
+.card .seal{position:absolute;right:58px;top:16px;width:34px;height:34px;border:2px solid var(--seal);color:var(--seal);font:700 13px/1 "Noto Serif TC",serif;display:grid;place-items:center;transform:rotate(-4deg)}
+</style>
+<aside class="card" id="card" role="dialog" aria-modal="false" aria-labelledby="cn">
+  <button class="x" id="cx" aria-label="Close">×</button>
+  <div class="seal zh" aria-hidden="true">柏克</div>
+  <div class="ch" id="cc"></div><h3 id="cn"></h3><p id="ci"></p>
+</aside>
+
+<style>
+.made{padding:clamp(28px,4vw,56px) max(4vw,16px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px}
+.made h2{font-size:clamp(28px,3vw,40px)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{border-top:2px solid var(--seal);padding-top:10px}
+.steps b{display:block;font:600 21px/1.15 "Cormorant Garamond",serif;margin-bottom:4px}
+.steps li p{margin:0;font-size:15px;color:var(--mute)}
+footer{padding:18px max(4vw,16px) 30px;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+@media(max-width:760px){.made{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="made">
+  <div><h2>How it was painted</h2><p style="color:var(--mute)">CS 280A final project, UC Berkeley. Every pixel was generated, but the layout follows the real map.</p></div>
+  <ol class="steps">
+    <li><b>Story from the map</b><p>Landmarks placed by their real coordinates: east to west along the scroll, north to south as depth, Strawberry Creek as the river.</p></li>
+    <li><b>Style from the original</b><p>An SDXL LoRA trained for 1,200 steps on crops of a public-domain scan of the Song-dynasty scroll.</p></li>
+    <li><b>Layout from photos</b><p>Edges of each landmark, cut out from reference photos, guide a Canny ControlNet so buildings land where the map puts them.</p></li>
+    <li><b>One continuous painting</b><p>MultiDiffusion denoises 61 overlapping windows together, each with its own chapter prompt, so the 16,384-pixel scroll has no seams.</p></li>
+  </ol>
+</section>
+<footer>Style source: <i>Along the River During the Qingming Festival</i>, attributed to Zhang Zeduan (public domain). Landmark reference photos: Wikimedia Commons, credited in the project's credits file. Hover areas follow the map-based layout and are approximate.</footer>
+
+<script>
+{
+const D=/*DATA*/null;
+const view=document.getElementById('view'),track=document.getElementById('track'),chap=document.getElementById('chap');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct=(v,t)=>v/t*100+'%';
+function bgFor(b){const bw=b.w>=1024?0:b.tx/(1024-b.w)*100,bh=b.h>=768?0:b.ty/(768-b.h)*100;
+  return `background-image:url(tiles/${String(b.tile).padStart(2,'0')}_${D.keys[b.tile]}.jpg);background-size:${1024/b.w*100}% ${768/b.h*100}%;background-position:${bw}% ${bh}%`}
+function place(b){return `left:${pct(b.x,D.W)};top:${pct(b.y,D.H)};width:${pct(b.w,D.W)};height:${pct(b.h,D.H)}`}
+function fxHTML(){
+  return D.water.map(b=>`<div class="fx water" style="${place(b)};${bgFor(b)}"></div>`).join('')
+   +D.trees.map((b,k)=>`<div class="fx tree" style="${place(b)};${bgFor(b)};--t:${3.6+(k%5)*0.7}s;--dl:-${(k*1.3)%4}s;--a:${0.6+(k%3)*0.25}deg"></div>`).join('')
+   +D.mist.map((b,k)=>`<div class="fx mist" style="${place(b)};--t:${34+k*9}s"></div>`).join('')
+   +D.birds.map((b,k)=>{const w=70,dir=b.dist<0;return `<svg class="fx flock" viewBox="0 0 70 26" style="left:${pct(b.x,D.W)};top:${pct(b.y,D.H)};width:${pct(w,D.W)};height:${pct(26,D.H)};--t:${b.dur}s;--dl:-${(k*9)%b.dur}s;--d:${b.dist/w*100}%"><path d="M2 12q4-5 8 0q4-5 8 0"/><path d="M24 6q3-4 6 0q3-4 6 0"/><path d="M40 15q4-5 8 0q4-5 8 0"/><path d="M58 9q3-4 5 0q3-4 5 0"/></svg>`}).join('');
+}
+const tile=i=>`tiles/${String(i).padStart(2,'0')}_${D.keys[i]}.jpg`;
+// tiles: story segment 0 is the right end, so the row is reversed
+track.innerHTML=D.keys.map((k,i)=>`<img src="${tile(i)}" alt="" ${i>3?'loading="lazy"':''} decoding="async">`).join('')
+ +fxHTML()+[...D.spots,...D.areas].map((s,j)=>`<div class="spot${s.district?' district':''}${s.y<90?' low':''}" tabindex="0" role="button" data-j="${j}"
+   style="left:${s.x/D.W*100}%;top:${s.y/D.H*100}%;width:${s.w/D.W*100}%;height:${s.h/D.H*100}%" aria-label="${esc(s.name)}"><span class="tag">${esc(s.name)}</span></div>`).join('');
+track.insertAdjacentHTML('beforeend',D.movers.map((m,k)=>{const sx=m.rev?-1:1;const d=(m.rev?-1:1)*m.dist/m.w*100;
+  return `<div class="mover ${m.kind}" style="left:${(m.rev?m.x+m.dist:m.x)/D.W*100}%;top:${m.y/D.H*100}%;width:${m.w/D.W*100}%;height:${m.h/D.H*100}%;${m.rev?'margin-left:-'+(0)+'px':''}"><img src="${m.src}" alt="" style="--t:${m.dur}s;--d:${d}%;--f:1;--dl:-${(k*7)%m.dur}s"></div>`}).join(''));
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.getElementById('fxsvg').pauseAnimations();
+const pp=document.getElementById('pp');pp.onclick=()=>{const on=track.classList.toggle('paused');const sv=document.getElementById('fxsvg');on?sv.pauseAnimations():sv.unpauseAnimations();pp.setAttribute('aria-pressed',on);pp.textContent=on?'▶':'❚❚';pp.setAttribute('aria-label',on?'Play the moving figures':'Pause the moving figures')};
+const all=[...D.spots,...D.areas];
+const chapterAt=x=>D.chapters.find(c=>x>=c.L&&x<c.R)||D.chapters[0];
+// height / zoom
+let zoom=1;
+const baseH=()=>Math.max(260,Math.min(window.innerHeight*0.62,720));
+function setZoom(z,keep=true){
+  const c=(view.scrollLeft+view.clientWidth/2)/track.scrollWidth;
+  zoom=Math.max(1,Math.min(4,z));track.style.setProperty('--h',baseH()*zoom+'px');
+  if(keep)view.scrollLeft=c*track.scrollWidth-view.clientWidth/2;update();
+}
+document.getElementById('zi').onclick=()=>setZoom(zoom*1.4);
+document.getElementById('zo').onclick=()=>setZoom(zoom/1.4);
+// wheel: scrolling down unrolls the scroll forward (to the left)
+view.addEventListener('wheel',e=>{if(e.ctrlKey){e.preventDefault();setZoom(zoom*(e.deltaY<0?1.12:1/1.12));return}
+  if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){e.preventDefault();view.scrollLeft-=e.deltaY}},{passive:false});
+view.addEventListener('keydown',e=>{const s=view.clientWidth*.6;
+  if(e.key==='ArrowLeft'){view.scrollBy({left:-s,behavior:'smooth'});e.preventDefault()}
+  if(e.key==='ArrowRight'){view.scrollBy({left:s,behavior:'smooth'});e.preventDefault()}
+  if(e.key==='+'||e.key==='=')setZoom(zoom*1.4); if(e.key==='-')setZoom(zoom/1.4)});
+// drag to pan
+let dx=null,moved=0;
+view.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dx=e.clientX;moved=0;view.classList.add('drag')});
+window.addEventListener('pointermove',e=>{if(dx===null)return;const d=e.clientX-dx;moved+=Math.abs(d);view.scrollLeft-=d;dx=e.clientX});
+window.addEventListener('pointerup',()=>{dx=null;view.classList.remove('drag')});
+// card
+const card=document.getElementById('card');let open=null;
+function show(j){const s=all[j];open=j;
+  document.getElementById('cn').textContent=s.name;document.getElementById('ci').textContent=s.info;
+  document.getElementById('cc').textContent=chapterAt(s.x+s.w/2).title;card.classList.add('open');
+  track.querySelectorAll('.spot.on').forEach(n=>n.classList.remove('on'));track.querySelector(`[data-j="${j}"]`).classList.add('on')}
+function hide(){card.classList.remove('open');open=null;track.querySelectorAll('.spot.on').forEach(n=>n.classList.remove('on'))}
+track.addEventListener('click',e=>{const t=e.target.closest('.spot');if(!t||moved>6)return;show(+t.dataset.j)});
+track.addEventListener('keydown',e=>{const t=e.target.closest('.spot');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(+t.dataset.j)}});
+document.getElementById('cx').onclick=hide;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+// minimap + chapter title
+const SHORT={hills:'Hills',campus:'UC Berkeley',downtown:'Downtown',shore:'Shore',baybridge:'Bay Bridge',ferry:'Ferry',chinatown:'Chinatown',goldengate:'Golden Gate'};
+const strip=document.getElementById('strip'),win=document.getElementById('win'),mini=document.getElementById('mini');
+strip.innerHTML=D.keys.map((k,i)=>`<img src="${tile(i)}" alt="" loading="lazy">`).join('');
+document.getElementById('ticks').innerHTML=D.chapters.map((c,i)=>`<span class="${i%2?'':'k'}" data-x="${(c.L+c.R)/2}" style="left:${(c.L+c.R)/2/D.W*100}%">${esc(SHORT[c.key]||c.title)}</span>`).join('');
+const jump=fx=>{view.scrollTo({left:fx*track.scrollWidth-view.clientWidth/2,behavior:'smooth'})};
+mini.addEventListener('click',e=>{const r=mini.getBoundingClientRect();jump((e.clientX-r.left)/r.width)});
+document.getElementById('ticks').addEventListener('click',e=>{const t=e.target.closest('span');if(t)jump(+t.dataset.x/D.W)});
+let last='';
+function update(){const tw=track.scrollWidth||1;
+  win.style.left=view.scrollLeft/tw*100+'%';win.style.width=view.clientWidth/tw*100+'%';
+  const c=chapterAt((view.scrollLeft+view.clientWidth/2)/tw*D.W);
+  if(c.key!==last){last=c.key;const [zh,en]=c.title.split(' · ');chap.style.opacity=0;
+    setTimeout(()=>{chap.children[0].textContent=zh;chap.children[1].textContent=en||'';chap.style.opacity=1},250)}}
+view.addEventListener('scroll',update,{passive:true});
+new ResizeObserver(()=>setZoom(zoom)).observe(view);
+// start at the right end: the beginning of the story
+setZoom(1,false);
+const first=track.querySelector('img');
+let touched=false;['pointerdown','wheel','keydown'].forEach(ev=>view.addEventListener(ev,()=>touched=true,{passive:true}));mini.addEventListener('click',()=>touched=true);
+const toStart=()=>{if(touched)return;view.scrollLeft=track.scrollWidth;update()};
+if(first.complete)toStart();else first.addEventListener('load',toStart,{once:true});
+requestAnimationFrame(toStart);
+}
+</script>
+</body>
+</html>

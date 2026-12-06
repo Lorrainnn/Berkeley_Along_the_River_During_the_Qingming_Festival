@@ -1,0 +1,878 @@
+{
+  "source/qingming_song.jpg": {
+    "bytes": 19320386,
+    "sha256": "ad9ccd836874141c985c8db89589d7f6960719eda8281966646eb41a6ed02950"
+  },
+  "dataset/metadata.jsonl": {
+    "bytes": 7462,
+    "sha256": "2be5b63ac9d3334f39218f210960667b114aca8c3aeebbdfdd1937c2572eb0cf"
+  },
+  "dataset/qingming_song_0023.jpg": {
+    "bytes": 587971,
+    "sha256": "75152e0c9b7c9df6dc04b138d7056b665abfee68b8723026bcdba473debbac0c"
+  },
+  "dataset/qingming_song_0037.jpg": {
+    "bytes": 529442,
+    "sha256": "3428d89f529f9ecad2cf8958ad0bb738a1c408c6b0653cf20beeda197d13a0cc"
+  },
+  "dataset/qingming_song_0036.jpg": {
+    "bytes": 545270,
+    "sha256": "4df45a659c4689dfb7f7a38b76a72bbfc6799299f53f88e14e5e64d903811c5b"
+  },
+  "dataset/qingming_song_0022.jpg": {
+    "bytes": 610640,
+    "sha256": "1d92c2791f70f911ed658647c9f2a088eb74a719f66289ab85d05cee7522d0b4"
+  },
+  "dataset/qingming_song_0008.jpg": {
+    "bytes": 588758,
+    "sha256": "7809a61dffe23c0b31e2032f63c83759ae6465f2e5020ce280bf0746943bb9af"
+  },
+  "dataset/qingming_song_0034.jpg": {
+    "bytes": 573654,
+    "sha256": "40186d5d074b6ea05e99d7bb7fa2a62ce1a5bc3c27a0ab44234498dad2f86466"
+  },
+  "dataset/qingming_song_0020.jpg": {
+    "bytes": 601161,
+    "sha256": "959e4be4befe76dc833205e5c37dc706e78f528c1ec3988005c1f241463d08b7"
+  },
+  "dataset/qingming_song_0021.jpg": {
+    "bytes": 605646,
+    "sha256": "a62f4257598af0d0327cfbbf1baaea81bacee525120ec5f716fc3654e55660b6"
+  },
+  "dataset/qingming_song_0035.jpg": {
+    "bytes": 567557,
+    "sha256": "8ab6f795226f237d1ca0fdc234615f5fc1206a208139987e08067e7515c30ab1"
+  },
+  "dataset/qingming_song_0009.jpg": {
+    "bytes": 588994,
+    "sha256": "4c90f5d462477b1823d9d0fa05c4744312cd83ce7397aee121ee426e063d4614"
+  },
+  "dataset/qingming_song_0031.jpg": {
+    "bytes": 577846,
+    "sha256": "c5cd08cd56aa2d457b77f2b5e16824a1ddffff7937155b974784ce8752c384fd"
+  },
+  "dataset/qingming_song_0025.jpg": {
+    "bytes": 566134,
+    "sha256": "9eeb75c05ccacf961ea710e8291b09f98fb7124d88dc02533fc2413f789f6946"
+  },
+  "dataset/qingming_song_0019.jpg": {
+    "bytes": 595511,
+    "sha256": "0f632981f03440a2f089db7739c79eca5fe0ddfc77d2a6a4b53536e53021dd85"
+  },
+  "dataset/qingming_song_0018.jpg": {
+    "bytes": 588733,
+    "sha256": "00d4c78423fa99522a7b841ab893a9c498ffc25cfbbe55c5c5fd5e15e3208a0a"
+  },
+  "dataset/qingming_song_0024.jpg": {
+    "bytes": 565471,
+    "sha256": "e397145160ce3894a6dfbc00e0fd64acb14c75b770cbc8f8704f9f97be63c686"
+  },
+  "dataset/qingming_song_0030.jpg": {
+    "bytes": 578921,
+    "sha256": "1562a8255086c2e76d444480d009810cc6332bc47dbca8712b0ce69cf8d774dd"
+  },
+  "dataset/qingming_song_0026.jpg": {
+    "bytes": 566016,
+    "sha256": "e30c92d963fc86691f4176f4abad6102efbed0dcb773e9f69b8e4394f59f485b"
+  },
+  "dataset/qingming_song_0032.jpg": {
+    "bytes": 557354,
+    "sha256": "076f46e769af8196e0c565acd15f9fd34cb841fca8ec8da9485caab00d68b77e"
+  },
+  "dataset/qingming_song_0033.jpg": {
+    "bytes": 558244,
+    "sha256": "ccef82d76a0fa3510590b1a717870dd819dbbb89ee1192a91cbaab5f438640cc"
+  },
+  "dataset/qingming_song_0027.jpg": {
+    "bytes": 555170,
+    "sha256": "f1398e56108d33bf34fd6fda1ec6d5d6f109766196b616449e978a00ab7d8ede"
+  },
+  "dataset/qingming_song_0040.jpg": {
+    "bytes": 518526,
+    "sha256": "3430e44d84475fc5aa0bb07294db6ba640e51305f4ac6ee120c5cf0806e625b6"
+  },
+  "dataset/qingming_song_0002.jpg": {
+    "bytes": 596437,
+    "sha256": "4e32b8bcc0ebeca93e6cdfd58d31a509c1b09b974d48cfb230396378d0c8f2ac"
+  },
+  "dataset/qingming_song_0016.jpg": {
+    "bytes": 588937,
+    "sha256": "0a2d7e6b9dafe44bfff2768d46f2d7866f6c4f602d5f6d06200f9e39a3e98b96"
+  },
+  "dataset/qingming_song_0017.jpg": {
+    "bytes": 583401,
+    "sha256": "61ea8641e1bff1f7a2660eb3a8f88de0ef19408a671c4374456e172260be43d9"
+  },
+  "dataset/qingming_song_0003.jpg": {
+    "bytes": 601242,
+    "sha256": "5a7a60626ff00c3a8abc2efd27add884b2a3ef6e9d0396c78ea36d039811993f"
+  },
+  "dataset/qingming_song_0029.jpg": {
+    "bytes": 558121,
+    "sha256": "892122a995802bea10cf5879e278f17bfca131bc95e5d5d24b5e2b4c2ea9f5e2"
+  },
+  "dataset/qingming_song_0015.jpg": {
+    "bytes": 597196,
+    "sha256": "8b082505ef8e433a2a6e652f58d2d9baea687beed2040944d71a01f0e72826d9"
+  },
+  "dataset/qingming_song_0001.jpg": {
+    "bytes": 609030,
+    "sha256": "c8e59cf0a52668a8f37de300adcedd7ecf088bebf295ce53e448b9eca7cb6025"
+  },
+  "dataset/qingming_song_0000.jpg": {
+    "bytes": 566650,
+    "sha256": "1862aea1219d2d70237a4e27850be2cbd589c6aa25578a4697ec13320cc3f67f"
+  },
+  "dataset/qingming_song_0014.jpg": {
+    "bytes": 600427,
+    "sha256": "d03010adf9846aad0f9be27971faaa7e4316d177a5f12f9faf05e2cef460deaa"
+  },
+  "dataset/qingming_song_0028.jpg": {
+    "bytes": 545755,
+    "sha256": "3ac520933e66dcfc73258982815fb1bee0400021806e2faf1088b5e5fa93f034"
+  },
+  "dataset/qingming_song_0010.jpg": {
+    "bytes": 609534,
+    "sha256": "eebc4b285505b2ee130d19d15913a3aad234058a414c10ba1fb01d3c82327b1f"
+  },
+  "dataset/qingming_song_0004.jpg": {
+    "bytes": 616961,
+    "sha256": "33951f3286dd69ebde328ec0cd9969a2634485c8016dcba8c046afff8e9b1be5"
+  },
+  "dataset/qingming_song_0038.jpg": {
+    "bytes": 525370,
+    "sha256": "e314b6668c2d419c678642fe193ffda01e2b06d6a577492fa1ad10548056016a"
+  },
+  "dataset/qingming_song_0039.jpg": {
+    "bytes": 524648,
+    "sha256": "7e8765faa70d11e2c54ec630153ddf7bbb265130756a950e660d812e4c94c311"
+  },
+  "dataset/qingming_song_0005.jpg": {
+    "bytes": 610758,
+    "sha256": "34909c9534122cc9bae6088257614d834c899543e305708fbd7797baf777956d"
+  },
+  "dataset/qingming_song_0011.jpg": {
+    "bytes": 607441,
+    "sha256": "ad961ed4e31a5d29ae7980621788611b7612c6a20e7e4481f035f6af60f483de"
+  },
+  "dataset/qingming_song_0007.jpg": {
+    "bytes": 612031,
+    "sha256": "652b1b493fe27e76e2cd3e3557a67f9f8537ec2ecceec90edfe029e2f3671977"
+  },
+  "dataset/qingming_song_0013.jpg": {
+    "bytes": 607051,
+    "sha256": "1a9b4cc8cf0f7915c22a1a63184e3b4880859b16278b38121ddfce547a8a4ea1"
+  },
+  "dataset/qingming_song_0012.jpg": {
+    "bytes": 604894,
+    "sha256": "61e93629d3b8bb396816aec0c1a18652ece3385faff585e3daa52e06d619836f"
+  },
+  "dataset/qingming_song_0006.jpg": {
+    "bytes": 610016,
+    "sha256": "0e07032fff3208067f97013b211dead02be880eddbb4bd3374f8acb6c3744510"
+  },
+  "landmarks/hearst_mining.jpg": {
+    "bytes": 2631767,
+    "sha256": "d3c4c668ef16d967e87302804697a37475cc6cc572281b3e9da31cfaf7a805da"
+  },
+  "landmarks/evans_hall.jpg": {
+    "bytes": 1388945,
+    "sha256": "c19cbedf0dc1450112e2bb21e49f8d26b6d0b7c9fb6447a9cd584935107188c1"
+  },
+  "landmarks/vlsb.jpg": {
+    "bytes": 2302740,
+    "sha256": "260926a3585906b15dbde061c810d0ca418230116a88ffc99eef5f5f03d0e6f8"
+  },
+  "landmarks/big_c.jpg": {
+    "bytes": 1672418,
+    "sha256": "9d1c63e1810b881b5c92626950dbb3113c0506a9e0f5cf69b4a6bafa788e881c"
+  },
+  "landmarks/berkeley_pier.jpg": {
+    "bytes": 295373,
+    "sha256": "bb46c4864f77d054286cc02ddb022356f391af4ba8c9c9f7344d8284da9ca896"
+  },
+  "landmarks/golden_gate.jpg": {
+    "bytes": 1812699,
+    "sha256": "c852fa36de7c74223d52500ce25bbf6b9db68385fd499b61da38b08988e35dd1"
+  },
+  "landmarks/memorial_stadium.jpg": {
+    "bytes": 1648609,
+    "sha256": "ea7e357e053452138cfb265d581d13650ace3351739eff2016e0535fec3f589d"
+  },
+  "landmarks/doe_library.jpg": {
+    "bytes": 1497606,
+    "sha256": "b3e0e9446fc0a33ecc2802b44df6ca1ae92eedf0b1cd81c1a5efc1b049b1936c"
+  },
+  "landmarks/international_house.jpg": {
+    "bytes": 915089,
+    "sha256": "12b81e84a347fc8f6c2494f8bb144bb4f00baf470df528a59ed6dca83c3b49ed"
+  },
+  "landmarks/lawrence_hall.jpg": {
+    "bytes": 1694475,
+    "sha256": "aea35f74816936ec7562b6e3dcd242b5aeac7a1c8688147a1bc02fd3027629ee"
+  },
+  "landmarks/chinatown_gate.jpg": {
+    "bytes": 1597677,
+    "sha256": "9ab431122b031cca1919bec27655c672eecc8bad9f70c71574e1277d7111569b"
+  },
+  "landmarks/bay_bridge.jpg": {
+    "bytes": 2243245,
+    "sha256": "6b2d3746a51f2df0c422f53b6143e6e1dabb6c49de144ce0b93223c0842a350d"
+  },
+  "landmarks/sather_gate.jpg": {
+    "bytes": 2123717,
+    "sha256": "4684c0934a6a036621d9464e6b9cb533ed373faf1433b31dbfb1eb852172ac2f"
+  },
+  "landmarks/greek_theatre.jpg": {
+    "bytes": 826696,
+    "sha256": "490cd9b68d42fa7ba58b432ec2e24535d0bd69976b7c15256999ac17087c0660"
+  },
+  "landmarks/sproul_hall.jpg": {
+    "bytes": 307020,
+    "sha256": "6e86917e6ae5148ea86a11900ea1169f0f6cc4a0c89f0d2e4d27bda323561387"
+  },
+  "landmarks/soda_hall.jpg": {
+    "bytes": 2326505,
+    "sha256": "e046d8c756162ab9056706b67fa90962824bdd2f89c45106ffa131ad82af7bea"
+  },
+  "landmarks/ferry_building.jpg": {
+    "bytes": 310191,
+    "sha256": "e3d2193b66b677ee0af288146b43c6414fa3f92726ad71e2ba04aeb243997af7"
+  },
+  "landmarks/wheeler_hall.jpg": {
+    "bytes": 6949511,
+    "sha256": "abdf749c31fc42a05d2ffe6bc4190d56a489ef860a9f038c2cbcc9ce2f85f830"
+  },
+  "landmarks/south_hall.jpg": {
+    "bytes": 2595484,
+    "sha256": "21cc88b9b61ff904249c74f07b3a676ad81d77073c122f8d9b2b36caf5b7ca2e"
+  },
+  "landmarks/campanile.jpg": {
+    "bytes": 532484,
+    "sha256": "791ba1afbb9c01f55273e8d8a71ecb0e7921a6e8fc98ec53377b8f2e09341cbe"
+  },
+  "landmarks_clean/hearst_mining.png": {
+    "bytes": 1009854,
+    "sha256": "a8e587270d15716f913a79e80a9fb428a28965f18325b7fbc7ff811a3399aac4"
+  },
+  "landmarks_clean/evans_hall.png": {
+    "bytes": 751691,
+    "sha256": "769c6db1c20c17f81c75bcbd3605c972fb362d1dfe3efad0a6b850d28332b567"
+  },
+  "landmarks_clean/vlsb.png": {
+    "bytes": 1249382,
+    "sha256": "00d38ed0bdeb2d42ba0547398bfa3f9a777f8c23360f5b7e66a898fd974072f3"
+  },
+  "landmarks_clean/big_c.png": {
+    "bytes": 36899,
+    "sha256": "483a9686b10ae630cd0a96819125ef9bb123fbd18beaecdc6dc4b1a54127f4f9"
+  },
+  "landmarks_clean/berkeley_pier.png": {
+    "bytes": 201857,
+    "sha256": "7b2de078d0cd7364ff4fffdb9c860a40392b02dae75f9d5f1d34b9e0ffa8344a"
+  },
+  "landmarks_clean/golden_gate.png": {
+    "bytes": 882810,
+    "sha256": "f99a5f4a0ff6b5c8df05d15c19e5d7ba885fc8d602721603d8c488312238de9b"
+  },
+  "landmarks_clean/memorial_stadium.png": {
+    "bytes": 1717969,
+    "sha256": "2c18c2fa6f52161b978601bae26843a762c8d67440724697b5d6fc20f100533d"
+  },
+  "landmarks_clean/doe_library.png": {
+    "bytes": 1394998,
+    "sha256": "b5afcd809291136635102eac344e759faae0bab359fbb87736e723065315a3e9"
+  },
+  "landmarks_clean/international_house.png": {
+    "bytes": 794561,
+    "sha256": "7ad35a73217887a86abe3e3e3a044b5145e571dc45f85df72c2a65338d061048"
+  },
+  "landmarks_clean/lawrence_hall.png": {
+    "bytes": 275799,
+    "sha256": "3e96acc737ad7cdead8152c92932e53acb3d94e98066c017c0cc530b91ce70b0"
+  },
+  "landmarks_clean/chinatown_gate.png": {
+    "bytes": 521625,
+    "sha256": "cddbc831ff77ff92dd6103e77b4b5cf639342140d693dc5dc8719370d4d6dac9"
+  },
+  "landmarks_clean/bay_bridge.png": {
+    "bytes": 728606,
+    "sha256": "c8cc1f742eecf7089b055ca413ebfd33bc649d90651ed20f736f2d21dd32a497"
+  },
+  "landmarks_clean/sather_gate.png": {
+    "bytes": 1205436,
+    "sha256": "c24751ad674000604859bdd7e69e4260bc3d85be28da8f2e7e568fd54c1ca5e1"
+  },
+  "landmarks_clean/greek_theatre.png": {
+    "bytes": 2372759,
+    "sha256": "f75888abdf67cf4d10fc46b7c0d79926c2a61810f86f5977d0cc1fccad925ba2"
+  },
+  "landmarks_clean/sproul_hall.png": {
+    "bytes": 813100,
+    "sha256": "aa7b553d165fc05af41a754615e89c0df01d389c50b4e960060bc9ce31241ea3"
+  },
+  "landmarks_clean/ferry_building.png": {
+    "bytes": 284005,
+    "sha256": "2006ffa4402811caeb8086d1ed97814c77558798e367782f525d5d9ca22835a8"
+  },
+  "landmarks_clean/soda_hall.png": {
+    "bytes": 2076631,
+    "sha256": "27c56c6ae2b9fcaf172a0c7ea8dec01f0dd9ca58d7a12df37d8f84f7655a1dc1"
+  },
+  "landmarks_clean/wheeler_hall.png": {
+    "bytes": 805058,
+    "sha256": "257935456d497e1a90a5de1a39be64b8464b5d79b3c01aed53cf8472045fb990"
+  },
+  "landmarks_clean/south_hall.png": {
+    "bytes": 1928267,
+    "sha256": "336f1fe0bfb84d102d09ed1290d740bb86f777ac72897b3851d74523c9fc86a0"
+  },
+  "landmarks_clean/campanile.png": {
+    "bytes": 479430,
+    "sha256": "26523df327a494576f283b2d9c93134c7e76b01e705ab4c1e27484dfa45f1d8c"
+  },
+  "layout/control.png": {
+    "bytes": 134354,
+    "sha256": "62523b0f8349a7fdbf7b1b7c538e52bb935c390837f72f357ecf02d691ba2d9e"
+  },
+  "lora/pytorch_lora_weights.safetensors": {
+    "bytes": 185963768,
+    "sha256": "e0b71ce74129f2374ed8a9c924a6c26e31ddb77046d35ae9b43cc6c98c8d7c04"
+  },
+  "lora/checkpoint-800/random_states_0.pkl": {
+    "bytes": 14821,
+    "sha256": "545a54c9972e2960e0a69fbc1dc275573d99a2b51088fd6baa26c088d5f1cf15"
+  },
+  "lora/checkpoint-800/optimizer.bin": {
+    "bytes": 95670181,
+    "sha256": "8959dd255df271ac265ce5d6244d6e12699485b5627ed6cc901f028f31e7edd6"
+  },
+  "lora/checkpoint-800/scaler.pt": {
+    "bytes": 1383,
+    "sha256": "6fef122931c86c2d2736773be787da21ac6460d41580735381e953556fb410be"
+  },
+  "lora/checkpoint-800/scheduler.bin": {
+    "bytes": 1401,
+    "sha256": "4475372fbf2e3da6d4807a0dff26b2fa33c10c5343d8d1571e5c893836d6c7ca"
+  },
+  "lora/checkpoint-800/pytorch_lora_weights.safetensors": {
+    "bytes": 185963768,
+    "sha256": "77ecf5d003b906a8bb52520e2e5f9188e6dbca2a9ac7f643f56b44ccf1856555"
+  },
+  "lora/checkpoint-1200/random_states_0.pkl": {
+    "bytes": 14821,
+    "sha256": "2f4469c7b5b8e8df648c84ff15443302d30e308e0571990587b00c7bd67606b0"
+  },
+  "lora/checkpoint-1200/optimizer.bin": {
+    "bytes": 95670181,
+    "sha256": "786f268fe25ac1b57bafcb25d3e1ed4f3ca7c358f541f370d5d3070f915a82d8"
+  },
+  "lora/checkpoint-1200/scaler.pt": {
+    "bytes": 1383,
+    "sha256": "18783150ac09b6b81cea5af47876a10bfe5f36c3d76aca4ffce5382bdfaf7b28"
+  },
+  "lora/checkpoint-1200/scheduler.bin": {
+    "bytes": 1401,
+    "sha256": "4f20a223ec8c418b379a53f88703f8537366f620f2a83456a4abe6daebc219f4"
+  },
+  "lora/checkpoint-1200/pytorch_lora_weights.safetensors": {
+    "bytes": 185963768,
+    "sha256": "e0b71ce74129f2374ed8a9c924a6c26e31ddb77046d35ae9b43cc6c98c8d7c04"
+  },
+  "lora/checkpoint-400/random_states_0.pkl": {
+    "bytes": 14821,
+    "sha256": "1da7a8a0036a3238cfab669d1e52b797d4a153c0f950b57898fbbf9e3ea8669e"
+  },
+  "lora/checkpoint-400/optimizer.bin": {
+    "bytes": 95670181,
+    "sha256": "012153fbc139263e9a365a98ce0c7b6c295fcf92f0e5d352807e719e9f00cb85"
+  },
+  "lora/checkpoint-400/scaler.pt": {
+    "bytes": 1383,
+    "sha256": "30858f23bcb22d0baef45bd4add9d6fa474141308c12653c706077b87d932e49"
+  },
+  "lora/checkpoint-400/scheduler.bin": {
+    "bytes": 1401,
+    "sha256": "d8ba04cfa1739c407a0d278ae1dd4a9331f9abceb47d92b77e6125e9d544ae38"
+  },
+  "lora/checkpoint-400/pytorch_lora_weights.safetensors": {
+    "bytes": 185963768,
+    "sha256": "d8a0857e9b15db930b49e34bc5f5d03710080250eaa4b1f86ba8f1feafb8ad37"
+  },
+  "lora/logs/text2image-fine-tune/events.out.tfevents.1796423083.e68d103a5b35.3531.0": {
+    "bytes": 58761,
+    "sha256": "e43faeb69e8d1c9cd0f3389e9af5c14e0116dc292110a726247c15cda6717ec7"
+  },
+  "lora/logs/text2image-fine-tune/1796423083.1525438/events.out.tfevents.1796423083.e68d103a5b35.3531.1": {
+    "bytes": 2622,
+    "sha256": "542caddd337ef77ec8b19b879351f23469df92fde4be5b34f458af1b8e4cd96b"
+  },
+  "lora/logs/text2image-fine-tune/1796423083.1622932/hparams.yml": {
+    "bytes": 1353,
+    "sha256": "a15141af1860c1255709e953ff595bd35a1aedb0ded77f03917eea599f4fc7fb"
+  },
+  "out/credits.csv": {
+    "bytes": 7996,
+    "sha256": "85a0fe32d1d97fa71953c61094bd327fe865fe2ce7866a346591a5b0d14bb731"
+  },
+  "out/preview.png": {
+    "bytes": 12859546,
+    "sha256": "d6569a72bca72008a668f10a29cd1c913bafbd733d81f500606cbbbcfb234273"
+  },
+  "out/scroll_raw.png": {
+    "bytes": 27098618,
+    "sha256": "4d383b44f2bc35ec70bae272aacdb9b5ba4dca34f5be763d7d81578fe8603392"
+  },
+  "out/map_to_scroll.png": {
+    "bytes": 155872,
+    "sha256": "63d5254370fe90f303dbba4d4271c186b146b64e9ba85a0b63913dd1c429b2bc"
+  },
+  "out/scroll_2x.jpg": {
+    "bytes": 20181627,
+    "sha256": "38d1b57c51a9f54c6e83b3f7529f76ece9f34f2b5951c9f7b5094bf098f87c96"
+  },
+  "out/preview_dryrun.png": {
+    "bytes": 3913740,
+    "sha256": "46518c9ca54c424d9f5748944daa5991bd4757c3a2bce1f9fd27c36f947b816e"
+  },
+  "out/scroll_labeled.png": {
+    "bytes": 33659902,
+    "sha256": "3be17b9374563293a9833efcede26059fb8a5aba8f2124bdbc485434a30adc93"
+  },
+  "out/scroll.png": {
+    "bytes": 33709001,
+    "sha256": "278c4b2e37b6f6c65e2268f7499d936d42054f1a7fcf15341ed725c97775ec4e"
+  },
+  "out/labels_overlay.png": {
+    "bytes": 132761,
+    "sha256": "74bb128b3610dacc349414c10648769804c96e0a0335bdc4160ce129113ef09a"
+  },
+  "out/tiles_2x/03_campus1.jpg": {
+    "bytes": 1491854,
+    "sha256": "8e9fe77e35ff191a3a2fc66aa187340ef695a39564b3d00748c5412933277b61"
+  },
+  "out/tiles_2x/06_campus4.jpg": {
+    "bytes": 1280973,
+    "sha256": "0f5088ad0d48b92b2dfb89b06505af9df8b0d549d9b795680de29beca6400b1a"
+  },
+  "out/tiles_2x/01_hills1.jpg": {
+    "bytes": 1292485,
+    "sha256": "e497c432566d3b7216cc9752a24ab2a5f64b863eedc2f45d1df33d260cd850e0"
+  },
+  "out/tiles_2x/10_downtown.jpg": {
+    "bytes": 1271101,
+    "sha256": "a7a6c961af7b0a4f758d407b652d4d747db8ed4fed575a0e64039a25dc03dcc3"
+  },
+  "out/tiles_2x/05_campus3.jpg": {
+    "bytes": 1378031,
+    "sha256": "d154d5d243a058518e6d67439b9351624b84444082da4a4f8d51dfcce9bd3a14"
+  },
+  "out/tiles_2x/09_campus7.jpg": {
+    "bytes": 1196720,
+    "sha256": "2bcbce5406a33ed6925a855aa897fe633f5eda3b25f8a2d6a582bbf7bc39675b"
+  },
+  "out/tiles_2x/15_goldengate.jpg": {
+    "bytes": 1126028,
+    "sha256": "211daf5e92542b14f49ebf37e38dd2c5630c4c0ee6cc3d19ff7bdbe24fd82b2b"
+  },
+  "out/tiles_2x/14_chinatown.jpg": {
+    "bytes": 1286675,
+    "sha256": "0bfb0a1004406be4dac6a1980ef100e1b5452398a1f4ac6e74dd0d0907952fd3"
+  },
+  "out/tiles_2x/13_ferry.jpg": {
+    "bytes": 1201827,
+    "sha256": "3d62ea499eb8d9143c8836071814063c53fb61521e891d28a85b56445c957963"
+  },
+  "out/tiles_2x/11_shore.jpg": {
+    "bytes": 1121754,
+    "sha256": "dfa2047e468ed1d0140a54c4dcc00a93b9740d13d7d9c86a5fc1f16803e6244a"
+  },
+  "out/tiles_2x/07_campus5.jpg": {
+    "bytes": 1224201,
+    "sha256": "c906e895cf9904f8d675071859efa9aa8706bcefd26f6a9e22046c0688cc9cb4"
+  },
+  "out/tiles_2x/02_campus0.jpg": {
+    "bytes": 1409855,
+    "sha256": "235e52eab63807f6c546b691e1ca273533c3d25dab3fc743bd55625580f3561b"
+  },
+  "out/tiles_2x/00_hills0.jpg": {
+    "bytes": 1330620,
+    "sha256": "7db1e483a0edaa6eb65f3281a9ae262968879bf5bd00a3e536269bca72a480ca"
+  },
+  "out/tiles_2x/12_baybridge.jpg": {
+    "bytes": 1049577,
+    "sha256": "08d00547cf8e3bdabb33ca47454bdd48bb17619d5b1af1e0a7103f6730afce70"
+  },
+  "out/tiles_2x/08_campus6.jpg": {
+    "bytes": 1248099,
+    "sha256": "1152d8b1029c357e1eebc036b3e18111dea72825ec5ea53be1851644b039bbd8"
+  },
+  "out/tiles_2x/04_campus2.jpg": {
+    "bytes": 1283697,
+    "sha256": "896b5b23c1a285205bcdc048fcebca68bb86ee55ea9c52407a771ddd6f4abd8a"
+  },
+  "out/tiles_labeled/03_campus1.jpg": {
+    "bytes": 572171,
+    "sha256": "89712d10a755015243af11d9c765f331ec223cf5feece238f6521617fb0c30d0"
+  },
+  "out/tiles_labeled/06_campus4.jpg": {
+    "bytes": 480892,
+    "sha256": "62a8488ca357fb87341dbaa7e4450d905088db98bf64523e0aa2ec21b8213507"
+  },
+  "out/tiles_labeled/01_hills1.jpg": {
+    "bytes": 549763,
+    "sha256": "dd811a6136f209efca6cd102c27e4360bfdd43bebef04abb791812221abd5b93"
+  },
+  "out/tiles_labeled/10_downtown.jpg": {
+    "bytes": 537240,
+    "sha256": "baedf753020fb65e650b677fd0c8434f3ffca670c88edd5ef05f88e13ed57686"
+  },
+  "out/tiles_labeled/05_campus3.jpg": {
+    "bytes": 570043,
+    "sha256": "65d785809f7d5fdc6eba9a4b5ece52f1250b44787d0563202251773c856c57b5"
+  },
+  "out/tiles_labeled/09_campus7.jpg": {
+    "bytes": 520430,
+    "sha256": "0e8a2280d7cd9868e3b7e803922c5d86ad93b85735e88c1331def3b4b7d51bce"
+  },
+  "out/tiles_labeled/15_goldengate.jpg": {
+    "bytes": 502126,
+    "sha256": "c3a978050f3f494ec191f0873151b81e554619e1fa2b812723fc6a704bcbfa92"
+  },
+  "out/tiles_labeled/14_chinatown.jpg": {
+    "bytes": 518575,
+    "sha256": "03dad7a4431d23d27b9c3c4ba5b17cf894cf4b6e6b8e180a1df4718df0a1e8dd"
+  },
+  "out/tiles_labeled/13_ferry.jpg": {
+    "bytes": 508487,
+    "sha256": "38ad05b76901d357ca914870447b4506aeef4dd11895c8dddae4eba61c2598aa"
+  },
+  "out/tiles_labeled/11_shore.jpg": {
+    "bytes": 519179,
+    "sha256": "29531d9b0eeebbc0aa84ff71c9f3805bfc30057e040ed5c408ad3ffacd9e60bd"
+  },
+  "out/tiles_labeled/07_campus5.jpg": {
+    "bytes": 506058,
+    "sha256": "9ac86cef94f51ca0b8ca136a12ce0610bb02636577c1176735aa49655b590875"
+  },
+  "out/tiles_labeled/02_campus0.jpg": {
+    "bytes": 567786,
+    "sha256": "f41e97030590d368d961b1cf7d46b1dca8660c460f83c255df91b218e04d0b4a"
+  },
+  "out/tiles_labeled/00_hills0.jpg": {
+    "bytes": 537827,
+    "sha256": "4b6d733e6fb59dc49f5fd2e0f2b4f20b65246416cca54014f43566c1bed10895"
+  },
+  "out/tiles_labeled/12_baybridge.jpg": {
+    "bytes": 487664,
+    "sha256": "c04f4e525bdc5a171e9149c9725ca529c2a68ee3bb6042e18fdc3b181416a0f4"
+  },
+  "out/tiles_labeled/08_campus6.jpg": {
+    "bytes": 534825,
+    "sha256": "d20eb24f1cf1d1aeb6753cc3d6ef3b0658623c82c595802eb98bf1e48bafac24"
+  },
+  "out/tiles_labeled/04_campus2.jpg": {
+    "bytes": 511705,
+    "sha256": "c8be1e9cc5a0d0dcf4fbe6f362a590dfd6dff9df0d65456a9d2c97a92e61a54b"
+  },
+  "out/tiles/03_campus1.jpg": {
+    "bytes": 572701,
+    "sha256": "4d73536715c24841ab579682e5d9276a14ae98699689fc758075a39bd0b45156"
+  },
+  "out/tiles/06_campus4.jpg": {
+    "bytes": 480280,
+    "sha256": "c049884be0f8ad312d0f3e012090bdb3ca2f827d6da20dd7aa62e0ba1f6bbd87"
+  },
+  "out/tiles/01_hills1.jpg": {
+    "bytes": 550057,
+    "sha256": "626897023f07f8f95805a46f418ffcc15fdd1b5101b3487c1b50705804fa6328"
+  },
+  "out/tiles/10_downtown.jpg": {
+    "bytes": 537717,
+    "sha256": "db2c9913ea3a3b1a07d739f06d72bacd8ad9e805eda197627abceaf84978ca54"
+  },
+  "out/tiles/05_campus3.jpg": {
+    "bytes": 571142,
+    "sha256": "4cf7e4cd7d895da51ef175ba45824d4e74e24111600075aa26de7791c8dcc5e2"
+  },
+  "out/tiles/09_campus7.jpg": {
+    "bytes": 520561,
+    "sha256": "d82b41c996aa453431a29e1d3676dc80d064cec502acb3f32dda49040fdbd738"
+  },
+  "out/tiles/15_goldengate.jpg": {
+    "bytes": 501644,
+    "sha256": "8e4240beac1e3158d8e0e37a7b147b6676549aaae7010bfaeeacf016bb86467c"
+  },
+  "out/tiles/14_chinatown.jpg": {
+    "bytes": 518880,
+    "sha256": "b5c8057de9e5faad2773f9dedb1582a2715499c1f16a9bda5facfeda11b3136f"
+  },
+  "out/tiles/13_ferry.jpg": {
+    "bytes": 508670,
+    "sha256": "aa485b1e526efa62bf6d199b0f864353950f7b480507bdd172fdf06867b5c301"
+  },
+  "out/tiles/11_shore.jpg": {
+    "bytes": 519123,
+    "sha256": "e2ee4bfef822a972cc47d648e59b189106c254af8db3df71f189540fde12fe45"
+  },
+  "out/tiles/07_campus5.jpg": {
+    "bytes": 505983,
+    "sha256": "2a1d12ae57f88ae781a40e4b4731ef249a2b615fb6b78d78d5e235c668b849eb"
+  },
+  "out/tiles/02_campus0.jpg": {
+    "bytes": 568495,
+    "sha256": "9742122a325f6d81099f37d5b3d7039b8a48b2f9addbf31c03456187bbd2c727"
+  },
+  "out/tiles/00_hills0.jpg": {
+    "bytes": 537065,
+    "sha256": "33175cd270c8f6e1978a045cdea70b43d05443b98f78552c407cba0bc858365e"
+  },
+  "out/tiles/12_baybridge.jpg": {
+    "bytes": 487250,
+    "sha256": "843180f3d336c4d23a919b75ac524c7136135dc8a3d62c8ee2a2d2df5421950a"
+  },
+  "out/tiles/08_campus6.jpg": {
+    "bytes": 535180,
+    "sha256": "845e8b811f875bcbbfff1cc3a0814f059d0d615f988ef99809cd17636563003e"
+  },
+  "out/tiles/04_campus2.jpg": {
+    "bytes": 511215,
+    "sha256": "512260087ac06f98adb9d4fbbcce8aa6362c080a2d57a630ce46d605ba0a97ff"
+  },
+  "out/sprites/cable_car_1.png": {
+    "bytes": 2288664,
+    "sha256": "d2811cfd4127b6ee5be0a9d8e847ae60f06898b254999bfa5f802d843ff88115"
+  },
+  "out/sprites/cable_car_0.png": {
+    "bytes": 2260470,
+    "sha256": "5e750b52ae711b8c65bf81fcc59a06c12de675ff66863f20bfdaeee32418f8b0"
+  },
+  "out/sprites/cable_car_2.png": {
+    "bytes": 2136775,
+    "sha256": "f41a35b6ebee4654a4093a8a6b309f5ee1873d65a21e22e22003991da289cb0a"
+  },
+  "out/sprites/cyclist_1.png": {
+    "bytes": 1967585,
+    "sha256": "1941be893c73f191f9a2d460676cd7a93f6d117190d5e4ab6ea74986ce457298"
+  },
+  "out/sprites/sailboat_1.png": {
+    "bytes": 1967627,
+    "sha256": "b5dca5ce5af8f5d9a838575ac53fafab14d1c7debca255eaeaa9f31d6f75955f"
+  },
+  "out/sprites/sailboat_0.png": {
+    "bytes": 2059652,
+    "sha256": "ad1e0a72c8a90e712ab821b2e7652808234fce344fe075bbc0115a1f4bcf943a"
+  },
+  "out/sprites/dog_walker_2.png": {
+    "bytes": 1941758,
+    "sha256": "a1fb4da9f64047a519c727b7d753c625c3e0348619c19a0716b81601d9e5e70c"
+  },
+  "out/sprites/cyclist_0.png": {
+    "bytes": 2024324,
+    "sha256": "1e68c7e033ca5dd96137753309d0f39bff78e2927f89d17bc5dab81a9716a2c2"
+  },
+  "out/sprites/cyclist_2.png": {
+    "bytes": 1920131,
+    "sha256": "79294f3db5dddeacc9b7826e890d18858b3f61cf270de764e91f9ef82a9d13a2"
+  },
+  "out/sprites/dog_walker_0.png": {
+    "bytes": 2039922,
+    "sha256": "dc5467954801095e092a9b8c21370e772f4940bd54f2bec691c55d5e1e873b6c"
+  },
+  "out/sprites/sailboat_2.png": {
+    "bytes": 1963472,
+    "sha256": "41d6d217e7e8d499ca47f3f31f9f7de6447768e3c7505bfd20f69de10523f444"
+  },
+  "out/sprites/dog_walker_1.png": {
+    "bytes": 1988086,
+    "sha256": "19e0096691c501cf9f22b86ab2de39e90d106948c9edb472bd2bed847be425a2"
+  },
+  "out/sprites/tea_vendor_2.png": {
+    "bytes": 2247874,
+    "sha256": "0f33fe577cfad7495d4f927ed275598d9616dd1bb3a64032f4c860f806ba0a02"
+  },
+  "out/sprites/tea_vendor_1.png": {
+    "bytes": 171523,
+    "sha256": "4557919b823c547e78d15f62dec11fa7338f08d7261d85ad6a1cb8a4299f572e"
+  },
+  "out/sprites/tea_vendor_0.png": {
+    "bytes": 73412,
+    "sha256": "80f556103492109089480510a86950656f605e062da05c53e900e962e06c05d1"
+  },
+  "out/sprites/student_backpack_1.png": {
+    "bytes": 2024667,
+    "sha256": "70cefff45187dda661727f9d1772203f319d339bdfdca66629ed690e66dee3b1"
+  },
+  "out/sprites/ferry_1.png": {
+    "bytes": 1969436,
+    "sha256": "a63bdb3026341d20dda594af0d745e7cf0113b5bd4399f23a7c8b8fa2b6f2c24"
+  },
+  "out/sprites/ferry_0.png": {
+    "bytes": 2061444,
+    "sha256": "cb3f657320e7a983a5a648533e6262773fd7bb0dfc8ce33df2a340066c1e0c82"
+  },
+  "out/sprites/student_backpack_0.png": {
+    "bytes": 2057494,
+    "sha256": "9aacc2491f3239a25a38202cd25efe02ef8f69d1e42028cd67fc554de950c703"
+  },
+  "out/sprites/student_backpack_2.png": {
+    "bytes": 1997975,
+    "sha256": "f019ad096a8fd38178a32c2174fff6766448cc2a5672921de7bbc81804c996f6"
+  },
+  "out/sprites/ferry_2.png": {
+    "bytes": 2078147,
+    "sha256": "0066ef68af42bc28e85482741c5a96e5cbd7be39096e0c39484914eadc207677"
+  },
+  "website/site/index.html": {
+    "bytes": 30913,
+    "sha256": "e78b7bbbfa50d6f33cdcd83457400c3ec9d249e842f301ee189b6ed37fdf5a8e"
+  },
+  "website/site/tiles/03_campus1.jpg": {
+    "bytes": 1019748,
+    "sha256": "aae3ed93743904edb9229f6b7147cc96395276c9394a7ef4adf49af4f82a4fd3"
+  },
+  "website/site/tiles/06_campus4.jpg": {
+    "bytes": 889416,
+    "sha256": "f9369c37bc223147142d2463fa4f5d4a1fc2b36d603044cd73608ae6be19ce73"
+  },
+  "website/site/tiles/01_hills1.jpg": {
+    "bytes": 947641,
+    "sha256": "28fa5f2283b7d7264bf33667fcef71ca2c6d1daca4ac23ab8a55b2a1e7d4aa65"
+  },
+  "website/site/tiles/10_downtown.jpg": {
+    "bytes": 929666,
+    "sha256": "53fd69a34c925dbc42b4307d29ac3b986ce7dbfc4431a2484b8ecf3c63fb5ad1"
+  },
+  "website/site/tiles/05_campus3.jpg": {
+    "bytes": 994778,
+    "sha256": "fae5a02dac6b91b562a2a8809a225186c4466a7f1a238521ed3ef5094d325545"
+  },
+  "website/site/tiles/09_campus7.jpg": {
+    "bytes": 894860,
+    "sha256": "e74a47b6a476b0435abe885a359e466f02075e47f632aea2eab087d328cb9cb5"
+  },
+  "website/site/tiles/15_goldengate.jpg": {
+    "bytes": 858912,
+    "sha256": "5f21ce5111b4ee1afec7775e8e25bb382ccc50f8d5a47eb8b942a5bf6bd777ba"
+  },
+  "website/site/tiles/14_chinatown.jpg": {
+    "bytes": 919109,
+    "sha256": "8d5677ad66b521e3d2f06e3cae4c5dfb9fc94af9e11f33f9d7fbf0c13e1765df"
+  },
+  "website/site/tiles/13_ferry.jpg": {
+    "bytes": 892063,
+    "sha256": "2a08d9bf881f85b21827bea154c1f980c1455210eff6974c9ec1a6f47f34356a"
+  },
+  "website/site/tiles/11_shore.jpg": {
+    "bytes": 869683,
+    "sha256": "865937ac394c2975f3366bdb108cf54780e3c465d7fa6c80a1ad21205aaa18f0"
+  },
+  "website/site/tiles/07_campus5.jpg": {
+    "bytes": 895853,
+    "sha256": "4895abd00d8e8b6dffc603665adf72e34b6c7abeada44bed311793de61ef83a2"
+  },
+  "website/site/tiles/02_campus0.jpg": {
+    "bytes": 995301,
+    "sha256": "a0b246fc5f038ece5cdd3c014c7d3ae7b9d71a6240239e535837484f60543143"
+  },
+  "website/site/tiles/00_hills0.jpg": {
+    "bytes": 946035,
+    "sha256": "020ed3d456010c21febd2911abedc726b8c1802b3d527fe1864de1d19a909cc1"
+  },
+  "website/site/tiles/12_baybridge.jpg": {
+    "bytes": 825875,
+    "sha256": "2453a4d9f94cce5124ab06ddbd9f48730c7bbf5352ac39dd21962e9fc1285102"
+  },
+  "website/site/tiles/08_campus6.jpg": {
+    "bytes": 938873,
+    "sha256": "f5bf77a8a5ff6aca5c8d94c463ec0215d9735b06716598fea34020713d6c5d79"
+  },
+  "website/site/tiles/04_campus2.jpg": {
+    "bytes": 916455,
+    "sha256": "f2df8926172dbe6b7afdebfa86dd84a6771536cbc28dd86e46a6c3f7611c46ec"
+  },
+  "website/site/sprites/boat_small.jpg": {
+    "bytes": 29995,
+    "sha256": "991d37f7934637d0eef22ebad5122fbaa421e26162463af51d50e36242f1b174"
+  },
+  "website/site/sprites/cyclist_a.jpg": {
+    "bytes": 13182,
+    "sha256": "0136317a985f304c2432da6c9045f6993c36763c71a4a92a985df82e08047f74"
+  },
+  "website/site/sprites/cyclist_c.jpg": {
+    "bytes": 8659,
+    "sha256": "d0f2fc1f21bd24e6d8518d9e71071d5f72a534ecc7a76b9c2fabee41db224927"
+  },
+  "website/site/sprites/ox.jpg": {
+    "bytes": 9238,
+    "sha256": "7d002f299ce5ab501f6818a43cc79ffcb025684d5514fc5506b2f131bbd3e6ff"
+  },
+  "website/site/sprites/carriers.jpg": {
+    "bytes": 11319,
+    "sha256": "ba50a343f49f27cb2415aca0d61f6d5fecbc9b380558beaf7706db93878e8bda"
+  },
+  "website/site/sprites/walker_a.jpg": {
+    "bytes": 6974,
+    "sha256": "8e20cdb2197299db5e9f6c6b91a7707f6bd04d7bb2f589912cffc7a7b7d856c2"
+  },
+  "website/site/sprites/walker_b.jpg": {
+    "bytes": 9966,
+    "sha256": "af56783cfd90396227459943c255b828d2cda8ccde3bde01c5bff5789cd72a8d"
+  },
+  "website/site/sprites/walkers_pair.jpg": {
+    "bytes": 9762,
+    "sha256": "81f0d9c558dc8a0c868e2182aa045b5e8e298a45d2aa7492a6edeba4392cc63a"
+  },
+  "website/site/sprites/boat_barge.jpg": {
+    "bytes": 65776,
+    "sha256": "98a702408be4b92c9d97556e967fd569e5281b2b7b4825db8dbb2816fc2b317b"
+  },
+  "website/site/sprites/boat_sail.jpg": {
+    "bytes": 75728,
+    "sha256": "ce7cb61fca6141e4389362d044d0ebe2301c72c5c47a9987166a56ea8123da91"
+  },
+  "website/site/sprites/horses.jpg": {
+    "bytes": 11669,
+    "sha256": "4f4070c73f140704b0eed68e78be619e23f4c1fd56fdacc3f80ce367aaea9bb2"
+  },
+  "notebooks/original/cs280a_qingming_scroll_v6.ipynb": {
+    "bytes": 3592398,
+    "sha256": "978847ffdff20f2c3301f77506c723aca9cd905692dcb1ac8827d96a6d6df9a6"
+  },
+  "notebooks/original/labels.py": {
+    "bytes": 4016,
+    "sha256": "b5f83487cca1e35ff59205c2cbf18322667bbbe7869f9b94718b08f0cc381a69"
+  },
+  "notebooks/original/compose.py": {
+    "bytes": 1131,
+    "sha256": "018907f9911a3a6e36b72d22be1261553e5596c39002cee0b15c9d33ad5dc6c3"
+  },
+  "notebooks/original/upscale.py": {
+    "bytes": 2505,
+    "sha256": "958230aa417ef8fa93d30a46cda257ac384e167a9c4c6221cf08ef9861d270cc"
+  },
+  "notebooks/original/README.md": {
+    "bytes": 9201,
+    "sha256": "04d803af5df35de00ef72635742444c67d0c562431a4cec3d7e79cc608c2a7f8"
+  },
+  "notebooks/original/next_thing_todo.txt": {
+    "bytes": 5992,
+    "sha256": "50084c37ee0085b18a9eea8df9af7661107c71bf85998d238b7d0e6d864ef0bc"
+  },
+  "notebooks/original/captions.py": {
+    "bytes": 4251,
+    "sha256": "e373cf9578ae1d4db9a07ed350fc9bd266308a0064a8bf958738f855fe8ad332"
+  },
+  "notebooks/original/website/README.md": {
+    "bytes": 1863,
+    "sha256": "e24a131e4837cbff0a2ecfb38c930b2663f16e3d65c918cdd1d74643dbff564c"
+  },
+  "notebooks/original/website/build_site.py": {
+    "bytes": 6425,
+    "sha256": "e930297a3ab6b9671e2a05ae79db165c475e86049edfc253ab6ff05ab8c605fa"
+  },
+  "EBGaramond.ttf": {
+    "bytes": 851176,
+    "sha256": "ef9512f92f6d579e5dc75af59a5a4b1b8b47d2eda89e00b954d44520e5369027"
+  }
+}

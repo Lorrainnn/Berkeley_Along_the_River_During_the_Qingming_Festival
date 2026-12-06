@@ -1,0 +1,46 @@
+# Environments and local configuration
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.cache/
+.local/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.DS_Store
+.ipynb_checkpoints/
+
+# Local data, existing outputs, and training artifacts stay preserved on disk.
+/source/
+/dataset/
+/dataset-*/
+/landmarks/
+/landmarks_clean/
+/landmarks_clean-*/
+/layout/
+/layout-*/
+/lora/
+/lora_v*/
+/out/
+/website/site/
+/EBGaramond.ttf
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.pkl
+events.out.tfevents.*
+checkpoint-*/
+
+# Historical originals may contain private metadata or unreviewed contributions.
+/notebooks/original/
+
+# Personal task notes remain archived locally.
+/next_thing_todo.txt

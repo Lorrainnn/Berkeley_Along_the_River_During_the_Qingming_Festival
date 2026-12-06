@@ -1,0 +1,329 @@
+{
+ "W": 16384,
+ "H": 768,
+ "N": 16,
+ "spots": [
+  {
+   "name": "Lawrence Hall of Science",
+   "x": 15532,
+   "y": 92,
+   "w": 237,
+   "h": 108,
+   "seg": 0,
+   "info": "Public science center in the hills above campus, opened in 1968."
+  },
+  {
+   "name": "Big C",
+   "x": 14803,
+   "y": 207,
+   "w": 70,
+   "h": 54,
+   "seg": 1,
+   "info": "Concrete letter C on Charter Hill, built by students in 1905."
+  },
+  {
+   "name": "Memorial Stadium",
+   "x": 13955,
+   "y": 371,
+   "w": 319,
+   "h": 123,
+   "seg": 2,
+   "info": "Cal football stadium, opened in 1923, built across the Hayward Fault."
+  },
+  {
+   "name": "International House",
+   "x": 13444,
+   "y": 351,
+   "w": 253,
+   "h": 169,
+   "seg": 2,
+   "info": "Residence hall for international and U.S. students, opened in 1930."
+  },
+  {
+   "name": "Greek Theatre",
+   "x": 12539,
+   "y": 281,
+   "w": 221,
+   "h": 92,
+   "seg": 3,
+   "info": "Open-air amphitheater given by Phoebe Hearst in 1903."
+  },
+  {
+   "name": "Hearst Mining Building",
+   "x": 11483,
+   "y": 209,
+   "w": 290,
+   "h": 138,
+   "seg": 4,
+   "info": "John Galen Howard's Beaux-Arts hall of 1907, home of materials science."
+  },
+  {
+   "name": "Evans Hall",
+   "x": 11047,
+   "y": 185,
+   "w": 276,
+   "h": 184,
+   "seg": 5,
+   "info": "Concrete home of mathematics and statistics, completed in 1971."
+  },
+  {
+   "name": "Sather Tower",
+   "x": 10823,
+   "y": 3,
+   "w": 139,
+   "h": 422,
+   "seg": 5,
+   "info": "The Campanile: a 307-foot bell tower with a carillon, finished in 1914. The tallest thing on the scroll."
+  },
+  {
+   "name": "South Hall",
+   "x": 10388,
+   "y": 387,
+   "w": 172,
+   "h": 108,
+   "seg": 5,
+   "info": "The oldest building on campus, from 1873."
+  },
+  {
+   "name": "Soda Hall",
+   "x": 9975,
+   "y": 183,
+   "w": 161,
+   "h": 115,
+   "seg": 6,
+   "info": "Home of computer science, opened in 1994."
+  },
+  {
+   "name": "Sproul Hall",
+   "x": 9632,
+   "y": 382,
+   "w": 263,
+   "h": 138,
+   "seg": 6,
+   "info": "Administration building of 1941; its steps were the stage of the 1964 Free Speech Movement."
+  },
+  {
+   "name": "Wheeler Hall",
+   "x": 9245,
+   "y": 295,
+   "w": 300,
+   "h": 131,
+   "seg": 6,
+   "info": "Neoclassical hall of 1917 with the largest lecture room on campus."
+  },
+  {
+   "name": "Doe Library",
+   "x": 8852,
+   "y": 276,
+   "w": 350,
+   "h": 146,
+   "seg": 7,
+   "info": "The university's main library, opened in 1911."
+  },
+  {
+   "name": "Sather Gate",
+   "x": 8583,
+   "y": 328,
+   "w": 253,
+   "h": 169,
+   "seg": 7,
+   "info": "Bronze gate of 1910 on the bridge over Strawberry Creek, once the main way onto campus."
+  },
+  {
+   "name": "MLK Student Union",
+   "x": 8202,
+   "y": 435,
+   "w": 230,
+   "h": 115,
+   "seg": 7,
+   "info": "Student union beside Lower Sproul Plaza, opened in 1961."
+  },
+  {
+   "name": "Valley Life Sciences Building",
+   "x": 7261,
+   "y": 302,
+   "w": 319,
+   "h": 123,
+   "seg": 8,
+   "info": "Huge 1930 science building with a T. rex skeleton cast in its atrium."
+  },
+  {
+   "name": "Berkeley Pier",
+   "x": 4416,
+   "y": 461,
+   "w": 384,
+   "h": 77,
+   "seg": 11,
+   "info": "Built in 1926, once reaching miles into the bay for the auto ferries."
+  },
+  {
+   "name": "Bay Bridge",
+   "x": 3123,
+   "y": 200,
+   "w": 922,
+   "h": 307,
+   "seg": 12,
+   "info": "Opened in 1936 between Oakland and San Francisco. Here it plays the Rainbow Bridge, the crowded climax of the original scroll."
+  },
+  {
+   "name": "Ferry Building",
+   "x": 2385,
+   "y": 184,
+   "w": 452,
+   "h": 323,
+   "seg": 13,
+   "info": "Waterfront terminal of 1898 with its clock tower, now a market hall."
+  },
+  {
+   "name": "Dragon Gate",
+   "x": 1520,
+   "y": 338,
+   "w": 237,
+   "h": 215,
+   "seg": 14,
+   "info": "Chinatown's gate at Grant Avenue and Bush Street, built in 1970."
+  },
+  {
+   "name": "Golden Gate Bridge",
+   "x": 81,
+   "y": 169,
+   "w": 759,
+   "h": 292,
+   "seg": 15,
+   "info": "Opened in 1937. The quiet ending, where the city gives way to fog and open water."
+  }
+ ],
+ "areas": [
+  {
+   "name": "Strawberry Canyon",
+   "x": 14336,
+   "y": 416,
+   "w": 1775,
+   "h": 120,
+   "info": "Wooded canyon behind the stadium where Strawberry Creek starts.",
+   "district": true
+  },
+  {
+   "name": "Faculty Glade",
+   "x": 10818,
+   "y": 370,
+   "w": 754,
+   "h": 120,
+   "info": "Lawn along the creek, a favorite picnic spot.",
+   "district": true
+  },
+  {
+   "name": "Memorial Glade",
+   "x": 9310,
+   "y": 324,
+   "w": 754,
+   "h": 120,
+   "info": "The big central lawn below Doe Library, with the bronze bear.",
+   "district": true
+  },
+  {
+   "name": "Sproul Plaza",
+   "x": 9562,
+   "y": 493,
+   "w": 704,
+   "h": 120,
+   "info": "Plaza of club tables and rallies, heart of student life since the 1960s.",
+   "district": true
+  },
+  {
+   "name": "Telegraph Avenue",
+   "x": 9461,
+   "y": 631,
+   "w": 1106,
+   "h": 120,
+   "info": "Street of bookstores, record shops and cafes running south from campus.",
+   "district": true
+  },
+  {
+   "name": "Eucalyptus Grove",
+   "x": 6546,
+   "y": 385,
+   "w": 1005,
+   "h": 120,
+   "info": "Grove of towering eucalyptus trees on the west edge of campus, planted in the 1880s.",
+   "district": true
+  },
+  {
+   "name": "Strawberry Creek",
+   "x": 6947,
+   "y": 430,
+   "w": 360,
+   "h": 70,
+   "info": "The creek that winds through campus. It stands in for the river of the original scroll.",
+   "district": true
+  }
+ ],
+ "chapters": [
+  {
+   "key": "hills",
+   "title": "卷首 · Berkeley Hills",
+   "L": 14336,
+   "R": 16384
+  },
+  {
+   "key": "campus",
+   "title": "校園 · UC Berkeley",
+   "L": 6144,
+   "R": 14336
+  },
+  {
+   "key": "downtown",
+   "title": "市中心 · Downtown Berkeley",
+   "L": 5120,
+   "R": 6144
+  },
+  {
+   "key": "shore",
+   "title": "海濱 · Berkeley Shoreline",
+   "L": 4096,
+   "R": 5120
+  },
+  {
+   "key": "baybridge",
+   "title": "海灣大橋 · Bay Bridge",
+   "L": 3072,
+   "R": 4096
+  },
+  {
+   "key": "ferry",
+   "title": "渡輪大廈 · Ferry Building",
+   "L": 2048,
+   "R": 3072
+  },
+  {
+   "key": "chinatown",
+   "title": "唐人街 · Chinatown",
+   "L": 1024,
+   "R": 2048
+  },
+  {
+   "key": "goldengate",
+   "title": "金門 · Golden Gate",
+   "L": 0,
+   "R": 1024
+  }
+ ],
+ "keys": [
+  "hills0",
+  "hills1",
+  "campus0",
+  "campus1",
+  "campus2",
+  "campus3",
+  "campus4",
+  "campus5",
+  "campus6",
+  "campus7",
+  "downtown",
+  "shore",
+  "baybridge",
+  "ferry",
+  "chinatown",
+  "goldengate"
+ ]
+}
