@@ -78,6 +78,16 @@ def build_story(filename, segment_width=1024, height=768):
                 + [chapter["prompt"]]
             )
         )
+    overrides = data.get("segment_prompts", {})
+    unknown = set(overrides) - {segment["key"] for segment in segments}
+    if unknown:
+        raise ValueError(f"Unknown segment prompt keys: {sorted(unknown)}")
+    for segment in segments:
+        if segment["key"] in overrides:
+            prompt = overrides[segment["key"]]
+            if not isinstance(prompt, str) or not prompt.strip():
+                raise ValueError("Segment prompt overrides must be nonempty strings.")
+            segment["prompt"] = prompt
     return dict(
         data,
         width=width,
